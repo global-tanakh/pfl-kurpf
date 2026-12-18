@@ -1,0 +1,17289 @@
+{
+"format": "make-tanakh-glosses/1",
+"language": "pfl",
+"source": {
+"repo": "larsgson/make-tanakh-work",
+"commit": "11031214",
+"editions": [
+"de-kurpf_BSB"
+],
+"chapters": 133
+},
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"lexemes": {
+"hbo:0001": [
+[
+"vadder",
+46
+],
+[
+"vädder",
+19
+],
+[
+"familie",
+1
+],
+[
+"vun vädder",
+1
+]
+],
+"hbo:0006": [
+[
+"ganz sicher umkummt",
+1
+],
+[
+"vernichde",
+1
+]
+],
+"hbo:0014": [
+[
+"hot wolle",
+2
+]
+],
+"hbo:0015a": [
+[
+"moin vadder",
+1
+]
+],
+"hbo:0033": [
+[
+"abiesriter",
+1
+]
+],
+"hbo:0041": [
+[
+"abinadab",
+1
+]
+],
+"hbo:0056": [
+[
+"hot getrauert",
+1
+],
+[
+"trauere",
+1
+]
+],
+"hbo:0057": [
+[
+"trauer",
+1
+]
+],
+"hbo:0060": [
+[
+"trauere",
+1
+],
+[
+"trauer",
+1
+]
+],
+"hbo:0061": [
+[
+"nää",
+1
+]
+],
+"hbo:0065": [
+[
+"abel mehola",
+1
+]
+],
+"hbo:0068": [
+[
+"stää",
+9
+],
+[
+"hachelstää",
+1
+]
+],
+"hbo:0085": [
+[
+"abraham",
+45
+],
+[
+"em abraham",
+2
+],
+[
+"abraham abraham",
+1
+]
+],
+"hbo:0086": [
+[
+"uf knie",
+1
+]
+],
+"hbo:0087": [
+[
+"abram",
+29
+]
+],
+"hbo:0113": [
+[
+"herr",
+17
+]
+],
+"hbo:0120": [
+[
+"mensch",
+25
+],
+[
+"mensche",
+7
+]
+],
+"hbo:0121": [
+[
+"adam",
+2
+]
+],
+"hbo:0121a": [
+[
+"adam",
+1
+]
+],
+"hbo:0122": [
+[
+"rode",
+2
+]
+],
+"hbo:0123": [
+[
+"edom",
+1
+]
+],
+"hbo:0127": [
+[
+"bodde",
+11
+],
+[
+"erd",
+7
+],
+[
+"land",
+3
+]
+],
+"hbo:0132": [
+[
+"knallrod",
+1
+],
+[
+"rodbackich",
+1
+]
+],
+"hbo:0134": [
+[
+"socke",
+1
+]
+],
+"hbo:0136": [
+[
+"herr",
+8
+]
+],
+"hbo:0139": [
+[
+"adoni zedek",
+1
+]
+],
+"hbo:0151": [
+[
+"adoram",
+1
+]
+],
+"hbo:0155": [
+[
+"pelz",
+1
+]
+],
+"hbo:0157": [
+[
+"hot liebghabt",
+4
+],
+[
+"du liebhoscht",
+1
+],
+[
+"gern hab",
+1
+],
+[
+"hot ghabt",
+1
+],
+[
+"liewer ghabt",
+1
+],
+[
+"sollscht liebhawwe",
+1
+],
+[
+"liebzuhawwe",
+1
+]
+],
+"hbo:0160": [
+[
+"lieb",
+1
+]
+],
+"hbo:0168": [
+[
+"zelt",
+8
+],
+[
+"zelde",
+4
+],
+[
+"hääm",
+1
+]
+],
+"hbo:0175": [
+[
+"aaron",
+25
+]
+],
+"hbo:0176": [
+[
+"oder",
+2
+]
+],
+"hbo:0182": [
+[
+"um gange",
+1
+]
+],
+"hbo:0194": [
+[
+"vielleicht",
+1
+]
+],
+"hbo:0199": [
+[
+"so wohr",
+1
+]
+],
+"hbo:0212": [
+[
+"räder",
+1
+]
+],
+"hbo:0213": [
+[
+"is schnell",
+1
+]
+],
+"hbo:0215": [
+[
+"scheine",
+2
+],
+[
+"licht gewwe",
+1
+],
+[
+"hot hell gemacht",
+1
+]
+],
+"hbo:0216": [
+[
+"licht",
+8
+],
+[
+"hell",
+1
+]
+],
+"hbo:0223": [
+[
+"uria",
+3
+]
+],
+"hbo:0226": [
+[
+"zeiche",
+9
+]
+],
+"hbo:0227": [
+[
+"seit",
+2
+],
+[
+"do",
+2
+],
+[
+"domols",
+1
+],
+[
+"moment",
+1
+]
+],
+"hbo:0241": [
+[
+"ohre",
+3
+],
+[
+"heere",
+1
+]
+],
+"hbo:0251": [
+[
+"brieder",
+31
+],
+[
+"bruder",
+25
+],
+[
+"annere",
+3
+],
+[
+"leit",
+2
+],
+[
+"verwandte",
+1
+],
+[
+"anner",
+1
+],
+[
+"zum",
+1
+]
+],
+"hbo:0256": [
+[
+"ahab",
+8
+]
+],
+"hbo:0259": [
+[
+"ää",
+7
+],
+[
+"erschde",
+6
+],
+[
+"ään",
+5
+],
+[
+"ääm",
+4
+],
+[
+"äner",
+4
+],
+[
+"äni",
+2
+],
+[
+"selwe",
+2
+],
+[
+"ääner",
+2
+]
+],
+"hbo:0260": [
+[
+"schilf",
+1
+]
+],
+"hbo:0269": [
+[
+"schwesder",
+6
+]
+],
+"hbo:0270": [
+[
+"hot feschtghangt",
+1
+],
+[
+"gepackt",
+1
+],
+[
+"hawwe land bsitz genumme",
+1
+],
+[
+"nemm",
+1
+]
+],
+"hbo:0272": [
+[
+"bsitz",
+1
+],
+[
+"land",
+1
+]
+],
+"hbo:0305": [
+[
+"ach doch",
+1
+]
+],
+"hbo:0310": [
+[
+"nooch",
+15
+],
+[
+"hinner",
+11
+],
+[
+"noochgeloffe",
+5
+],
+[
+"denooch",
+4
+],
+[
+"dodenooch",
+1
+],
+[
+"dann",
+1
+],
+[
+"weil",
+1
+],
+[
+"iwwer naus",
+1
+]
+],
+"hbo:0312": [
+[
+"annere",
+12
+],
+[
+"emol",
+2
+],
+[
+"nägschde",
+1
+],
+[
+"noch emol",
+1
+],
+[
+"noch",
+1
+]
+],
+"hbo:0314": [
+[
+"späder",
+1
+]
+],
+"hbo:0322": [
+[
+"widder",
+1
+]
+],
+"hbo:0335": [
+[
+"wo",
+1
+]
+],
+"hbo:0339": [
+[
+"kischt",
+1
+]
+],
+"hbo:0341": [
+[
+"foind",
+8
+],
+[
+"foinde",
+3
+]
+],
+"hbo:0342": [
+[
+"foindschaft",
+1
+]
+],
+"hbo:0346": [
+[
+"wo",
+1
+]
+],
+"hbo:0348": [
+[
+"isebel",
+1
+]
+],
+"hbo:0349": [
+[
+"wie",
+2
+]
+],
+"hbo:0352": [
+[
+"schoofbock",
+2
+]
+],
+"hbo:0357": [
+[
+"ajalon",
+1
+]
+],
+"hbo:0362": [
+[
+"elim",
+2
+]
+],
+"hbo:0367": [
+[
+"angscht",
+1
+]
+],
+"hbo:0369": [
+[
+"net",
+9
+],
+[
+"kääner",
+6
+],
+[
+"käner",
+5
+],
+[
+"kää",
+5
+],
+[
+"war kää",
+4
+],
+[
+"nix",
+2
+],
+[
+"kää do war",
+1
+],
+[
+"sunscht",
+1
+]
+],
+"hbo:0370": [
+[
+"wo",
+1
+]
+],
+"hbo:0376": [
+[
+"mann",
+35
+],
+[
+"männer",
+30
+],
+[
+"jeder",
+10
+],
+[
+"äner",
+5
+],
+[
+"ään",
+4
+],
+[
+"leit",
+3
+],
+[
+"mensch",
+3
+],
+[
+"käner",
+3
+]
+],
+"hbo:0386": [
+[
+"bett",
+1
+]
+],
+"hbo:0389": [
+[
+"bloß",
+2
+],
+[
+"awwer",
+2
+],
+[
+"grad",
+1
+],
+[
+"bloß noch",
+1
+]
+],
+"hbo:0398": [
+[
+"esse",
+15
+],
+[
+"esst",
+4
+],
+[
+"gesse",
+3
+],
+[
+"hot gesse",
+3
+],
+[
+"hab gesse",
+2
+],
+[
+"fresse",
+2
+],
+[
+"isst",
+2
+],
+[
+"hot gfresse",
+2
+]
+],
+"hbo:0400": [
+[
+"esse",
+7
+],
+[
+"zum esse",
+1
+]
+],
+"hbo:0402": [
+[
+"esse",
+2
+]
+],
+"hbo:0408": [
+[
+"net",
+11
+],
+[
+"kää",
+9
+],
+[
+"nix",
+2
+],
+[
+"kann net",
+1
+],
+[
+"nää",
+1
+]
+],
+"hbo:0410": [
+[
+"gott",
+8
+]
+],
+"hbo:0413": [
+[
+"zu",
+119
+],
+[
+"zum",
+111
+],
+[
+"in",
+29
+],
+[
+"em",
+14
+],
+[
+"uf",
+14
+],
+[
+"an",
+11
+],
+[
+"der",
+11
+],
+[
+"mit",
+7
+]
+],
+"hbo:0423": [
+[
+"schwur",
+1
+]
+],
+"hbo:0424": [
+[
+"ääch",
+1
+]
+],
+"hbo:0426": [
+[
+"gott",
+1
+]
+],
+"hbo:0428": [
+[
+"die",
+5
+],
+[
+"des",
+4
+],
+[
+"dene",
+3
+],
+[
+"dodenooch",
+1
+],
+[
+"dere",
+1
+],
+[
+"dieselb",
+1
+],
+[
+"so",
+1
+],
+[
+"do",
+1
+]
+],
+"hbo:0430": [
+[
+"gott",
+203
+],
+[
+"gedder",
+20
+],
+[
+"goddes",
+6
+],
+[
+"de gott",
+1
+]
+],
+"hbo:0435": [
+[
+"elul",
+1
+]
+],
+"hbo:0436": [
+[
+"eich",
+1
+]
+],
+"hbo:0452": [
+[
+"elia",
+12
+]
+],
+"hbo:0461": [
+[
+"eliëser",
+1
+]
+],
+"hbo:0463": [
+[
+"eliam",
+1
+]
+],
+"hbo:0477": [
+[
+"elisa",
+1
+]
+],
+"hbo:0481a": [
+[
+"gebunne",
+1
+]
+],
+"hbo:0485": [
+[
+"garwe",
+2
+],
+[
+"garb",
+2
+]
+],
+"hbo:0490": [
+[
+"witwe",
+1
+]
+],
+"hbo:0505": [
+[
+"dausende",
+2
+],
+[
+"sechshunnertdausend",
+1
+],
+[
+"zweeunzwanzichdausend",
+1
+],
+[
+"zehdausend",
+1
+],
+[
+"dausendsiwwehunnert",
+1
+],
+[
+"hunnertachtzichdausend",
+1
+]
+],
+"hbo:0517": [
+[
+"mudder",
+11
+],
+[
+"großmudder",
+1
+]
+],
+"hbo:0518": [
+[
+"wann",
+22
+],
+[
+"oder",
+11
+],
+[
+"außer",
+3
+],
+[
+"bloß",
+3
+],
+[
+"net",
+2
+],
+[
+"ob",
+2
+],
+[
+"awwer",
+1
+],
+[
+"sunscht",
+1
+]
+],
+"hbo:0519": [
+[
+"magd",
+4
+],
+[
+"sklavin",
+3
+]
+],
+"hbo:0520": [
+[
+"elle",
+8
+],
+[
+"äni elle",
+1
+]
+],
+"hbo:0539": [
+[
+"glaawe",
+2
+],
+[
+"hot geglaabt",
+1
+],
+[
+"werre bstätigt",
+1
+],
+[
+"hawwe geglaabt",
+1
+],
+[
+"wolle glaawe",
+1
+],
+[
+"vertraut",
+1
+],
+[
+"solle bstehe bleiwe",
+1
+]
+],
+"hbo:0553": [
+[
+"werd stärger",
+1
+],
+[
+"mutich",
+1
+],
+[
+"hot sich schnell",
+1
+]
+],
+"hbo:0559": [
+[
+"hot gsacht",
+244
+],
+[
+"hawwe gsacht",
+29
+],
+[
+"gsacht",
+23
+],
+[
+"sacht",
+10
+],
+[
+"saache",
+9
+],
+[
+"gsacht hot",
+4
+],
+[
+"saach",
+4
+],
+[
+"hot gfroocht",
+3
+]
+],
+"hbo:0567": [
+[
+"amoriter",
+6
+]
+],
+"hbo:0571": [
+[
+"treu",
+3
+],
+[
+"wohrheit",
+1
+],
+[
+"wohr",
+1
+],
+[
+"treie",
+1
+]
+],
+"hbo:0572": [
+[
+"kornsack",
+4
+],
+[
+"kornsäck",
+1
+]
+],
+"hbo:0575": [
+[
+"lang",
+2
+]
+],
+"hbo:0577": [
+[
+"ach",
+1
+]
+],
+"hbo:0584": [
+[
+"hawwe gejammert",
+1
+]
+],
+"hbo:0587": [
+[
+"mir",
+2
+],
+[
+"mer",
+1
+],
+[
+"sin",
+1
+],
+[
+"unser",
+1
+]
+],
+"hbo:0589": [
+[
+"ich",
+34
+],
+[
+"mich",
+1
+]
+],
+"hbo:0591": [
+[
+"schiffe",
+1
+]
+],
+"hbo:0595": [
+[
+"ich",
+34
+],
+[
+"losse ich",
+1
+],
+[
+"mich",
+1
+]
+],
+"hbo:0609": [
+[
+"asa",
+4
+]
+],
+"hbo:0615": [
+[
+"gfangene",
+1
+]
+],
+"hbo:0622": [
+[
+"is versammelt worre",
+2
+],
+[
+"leg aa",
+1
+],
+[
+"hot weggenumme",
+1
+],
+[
+"hot gsteckt",
+1
+],
+[
+"werscht versammelt",
+1
+],
+[
+"versammelt worre",
+1
+],
+[
+"letschde",
+1
+],
+[
+"hawwe sich versammelt",
+1
+]
+],
+"hbo:0623": [
+[
+"asaf",
+1
+]
+],
+"hbo:0631": [
+[
+"hot aagspannt",
+2
+],
+[
+"oigsperrt",
+1
+],
+[
+"bleibt oigsperrt",
+1
+],
+[
+"soll bleiwe",
+1
+],
+[
+"hot gfesselt",
+1
+],
+[
+"gebunne",
+1
+]
+],
+"hbo:0637": [
+[
+"werklich",
+1
+],
+[
+"wie viel mehr",
+1
+]
+],
+"hbo:0639": [
+[
+"wiedich",
+4
+],
+[
+"nas",
+2
+],
+[
+"gsicht",
+2
+],
+[
+"bees",
+2
+],
+[
+"zornich",
+1
+]
+],
+"hbo:0644a": [
+[
+"owwerbäcker",
+1
+]
+],
+"hbo:0645": [
+[
+"dann",
+1
+]
+],
+"hbo:0646": [
+[
+"efod",
+1
+]
+],
+"hbo:0653": [
+[
+"stockdunkel",
+1
+]
+],
+"hbo:0657": [
+[
+"awwer",
+1
+]
+],
+"hbo:0676": [
+[
+"finger",
+1
+]
+],
+"hbo:0680": [
+[
+"hoscht ufghowe",
+1
+]
+],
+"hbo:0681": [
+[
+"bei",
+1
+]
+],
+"hbo:0697": [
+[
+"heischrecke",
+5
+]
+],
+"hbo:0702": [
+[
+"vierhunnert",
+2
+],
+[
+"vierhunnertdreißich",
+2
+],
+[
+"vier",
+2
+],
+[
+"verzehde",
+1
+],
+[
+"vierhunnertfuffzich",
+1
+]
+],
+"hbo:0705": [
+[
+"verzich",
+13
+],
+[
+"verzichsde",
+1
+]
+],
+"hbo:0713": [
+[
+"purpurkleeder",
+1
+]
+],
+"hbo:0727": [
+[
+"lade",
+10
+],
+[
+"sarg",
+1
+]
+],
+"hbo:0730": [
+[
+"zederholz",
+1
+]
+],
+"hbo:0734": [
+[
+"weg",
+1
+]
+],
+"hbo:0736": [
+[
+"karawan",
+1
+]
+],
+"hbo:0748": [
+[
+"lang",
+2
+],
+[
+"werre lang",
+1
+]
+],
+"hbo:0753": [
+[
+"lang",
+2
+]
+],
+"hbo:0758": [
+[
+"aram",
+3
+],
+[
+"aramäer",
+2
+]
+],
+"hbo:0761": [
+[
+"aramäer",
+3
+]
+],
+"hbo:0775": [
+[
+"arpachschad",
+2
+]
+],
+"hbo:0776": [
+[
+"land",
+153
+],
+[
+"erd",
+66
+],
+[
+"bodde",
+9
+],
+[
+"welt",
+4
+],
+[
+"wilde",
+2
+],
+[
+"länner",
+2
+],
+[
+"menschheit",
+1
+],
+[
+"hääm",
+1
+]
+],
+"hbo:0779": [
+[
+"verflucht",
+2
+],
+[
+"will verfluche",
+1
+],
+[
+"wer verflucht",
+1
+],
+[
+"verflucht soi",
+1
+]
+],
+"hbo:0780": [
+[
+"ararat",
+1
+]
+],
+"hbo:0783": [
+[
+"artahsasta",
+1
+]
+],
+"hbo:0784": [
+[
+"feier",
+16
+],
+[
+"feiersäul",
+2
+],
+[
+"feierflamm",
+1
+]
+],
+"hbo:0801": [
+[
+"feieropfer",
+1
+]
+],
+"hbo:0802": [
+[
+"fraa",
+52
+],
+[
+"fraue",
+13
+],
+[
+"aamm",
+1
+],
+[
+"geheiert",
+1
+],
+[
+"witwe",
+1
+]
+],
+"hbo:0804": [
+[
+"assyrie",
+3
+],
+[
+"assur",
+1
+]
+],
+"hbo:0817": [
+[
+"schuldopfer",
+1
+]
+],
+"hbo:0819": [
+[
+"schuld",
+2
+]
+],
+"hbo:0821": [
+[
+"wach",
+1
+]
+],
+"hbo:0834": [
+[
+"wo",
+41
+],
+[
+"wie",
+16
+],
+[
+"was",
+11
+],
+[
+"so",
+10
+],
+[
+"so wie",
+6
+],
+[
+"die",
+4
+],
+[
+"weil",
+4
+],
+[
+"der",
+3
+]
+],
+"hbo:0836": [
+[
+"asser",
+2
+]
+],
+"hbo:0842": [
+[
+"aschera",
+1
+],
+[
+"ascherapfahl",
+1
+]
+],
+"hbo:0853": [
+[
+"an",
+3
+],
+[
+"em",
+3
+],
+[
+"werd kimmere",
+2
+],
+[
+"vor",
+2
+],
+[
+"mich",
+2
+],
+[
+"vum",
+2
+],
+[
+"erb",
+1
+],
+[
+"um",
+1
+]
+],
+"hbo:0854": [
+[
+"mit",
+45
+],
+[
+"bei",
+12
+],
+[
+"vun",
+3
+],
+[
+"um",
+2
+],
+[
+"un",
+1
+],
+[
+"mitgenumme",
+1
+],
+[
+"zum",
+1
+],
+[
+"außer",
+1
+]
+],
+"hbo:0856": [
+[
+"etbaal",
+1
+]
+],
+"hbo:0859": [
+[
+"du",
+47
+]
+],
+"hbo:0859a": [
+[
+"ihr",
+19
+],
+[
+"eich",
+1
+]
+],
+"hbo:0865": [
+[
+"schun frieher",
+1
+]
+],
+"hbo:0871a": [
+[
+"in",
+185
+],
+[
+"im",
+89
+],
+[
+"mit",
+57
+],
+[
+"uf",
+49
+],
+[
+"am",
+43
+],
+[
+"an",
+37
+],
+[
+"iwwer",
+30
+],
+[
+"durch",
+21
+]
+],
+"hbo:0871b": [
+[
+"wie s",
+1
+],
+[
+"in",
+1
+]
+],
+"hbo:0875": [
+[
+"brunne",
+2
+]
+],
+"hbo:0881": [
+[
+"beerot",
+1
+]
+],
+"hbo:0883": [
+[
+"beer lachai roi",
+1
+]
+],
+"hbo:0884": [
+[
+"beerscheba",
+2
+]
+],
+"hbo:0894": [
+[
+"babel",
+7
+]
+],
+"hbo:0899": [
+[
+"kleeder",
+4
+],
+[
+"gwand",
+2
+],
+[
+"purpurkleeder",
+1
+]
+],
+"hbo:0905": [
+[
+"ohne",
+3
+],
+[
+"allää",
+2
+],
+[
+"ganz",
+1
+]
+],
+"hbo:0905a": [
+[
+"stange",
+4
+]
+],
+"hbo:0908": [
+[
+"ausgedenkt",
+1
+]
+],
+"hbo:0914": [
+[
+"hot getrennt",
+2
+],
+[
+"trenne",
+2
+],
+[
+"solle trenne",
+1
+]
+],
+"hbo:0922": [
+[
+"leer",
+1
+]
+],
+"hbo:0926": [
+[
+"angscht",
+1
+]
+],
+"hbo:0929": [
+[
+"vieh",
+16
+],
+[
+"diere",
+1
+]
+],
+"hbo:0935": [
+[
+"is kumme",
+21
+],
+[
+"sin kumme",
+18
+],
+[
+"kumme",
+15
+],
+[
+"hot gebrocht",
+6
+],
+[
+"bringt",
+6
+],
+[
+"is gange",
+5
+],
+[
+"geh",
+4
+],
+[
+"kummt",
+4
+]
+],
+"hbo:0943": [
+[
+"irre rum",
+1
+]
+],
+"hbo:0953": [
+[
+"grubb",
+5
+],
+[
+"grubbe",
+1
+],
+[
+"loch",
+1
+],
+[
+"gfängnis",
+1
+]
+],
+"hbo:0954": [
+[
+"hawwe gschämt",
+1
+]
+],
+"hbo:0954a": [
+[
+"lang",
+1
+]
+],
+"hbo:0957": [
+[
+"händ",
+1
+]
+],
+"hbo:0959": [
+[
+"veracht",
+2
+],
+[
+"war veracht",
+1
+],
+[
+"veracht war",
+1
+]
+],
+"hbo:0961": [
+[
+"kriegsbeut",
+1
+]
+],
+"hbo:0974": [
+[
+"werd gepriift",
+1
+],
+[
+"gepriift werre",
+1
+]
+],
+"hbo:0977": [
+[
+"ausgsuchte",
+2
+],
+[
+"ausgsucht",
+2
+],
+[
+"entscheid",
+1
+],
+[
+"sucht aus",
+1
+],
+[
+"aussuche",
+1
+]
+],
+"hbo:0990": [
+[
+"bauch",
+2
+],
+[
+"kinner",
+1
+]
+],
+"hbo:0992": [
+[
+"pistazie",
+1
+]
+],
+"hbo:0994": [
+[
+"ach",
+2
+]
+],
+"hbo:0995": [
+[
+"verständich",
+1
+],
+[
+"verstehe",
+1
+]
+],
+"hbo:0996": [
+[
+"zwische",
+15
+],
+[
+"vun",
+4
+],
+[
+"un",
+2
+],
+[
+"am",
+1
+]
+],
+"hbo:1004": [
+[
+"haus",
+53
+],
+[
+"haiser",
+8
+],
+[
+"familie",
+4
+],
+[
+"gfängnis",
+4
+],
+[
+"hääm",
+3
+],
+[
+"palascht",
+3
+],
+[
+"inne",
+1
+],
+[
+"knechde",
+1
+]
+],
+"hbo:1008": [
+[
+"bethel",
+2
+]
+],
+"hbo:1022": [
+[
+"bethlehem",
+1
+]
+],
+"hbo:1029": [
+[
+"bet schitta",
+1
+]
+],
+"hbo:1032": [
+[
+"bet horon",
+2
+]
+],
+"hbo:1047": [
+[
+"bet peor",
+1
+]
+],
+"hbo:1058": [
+[
+"hot gheilt",
+6
+],
+[
+"hawwe gheilt",
+2
+]
+],
+"hbo:1060": [
+[
+"erschdgeborne",
+7
+],
+[
+"erschdgeburt",
+2
+]
+],
+"hbo:1061": [
+[
+"erschde",
+1
+]
+],
+"hbo:1062": [
+[
+"erschdgeburtsrecht",
+4
+]
+],
+"hbo:1065": [
+[
+"heile",
+1
+]
+],
+"hbo:1087": [
+[
+"alde",
+2
+]
+],
+"hbo:1097": [
+[
+"net",
+1
+]
+],
+"hbo:1101": [
+[
+"bringe durchenanner",
+1
+],
+[
+"durchenanner gebrocht hot",
+1
+]
+],
+"hbo:1104": [
+[
+"hawwe gfresse",
+2
+]
+],
+"hbo:1115": [
+[
+"net",
+2
+],
+[
+"annerscht",
+1
+]
+],
+"hbo:1116": [
+[
+"opferhehe",
+1
+]
+],
+"hbo:1121": [
+[
+"buwe",
+104
+],
+[
+"bu",
+43
+],
+[
+"sohn",
+32
+],
+[
+"kinner",
+10
+],
+[
+"alt",
+10
+],
+[
+"enkel",
+2
+],
+[
+"ammoniter",
+2
+],
+[
+"mensche",
+1
+]
+],
+"hbo:1129": [
+[
+"baue",
+6
+],
+[
+"hot gebaut",
+5
+],
+[
+"gebaut",
+2
+],
+[
+"hawwe gebaut",
+2
+],
+[
+"hot gemacht",
+1
+],
+[
+"kann kinner krigge",
+1
+],
+[
+"bauarweider",
+1
+]
+],
+"hbo:1143": [
+[
+"vorkämpfer",
+1
+]
+],
+"hbo:1144": [
+[
+"benjamin",
+5
+]
+],
+"hbo:1157": [
+[
+"hinner",
+1
+],
+[
+"fer",
+1
+]
+],
+"hbo:1165": [
+[
+"vieh",
+2
+]
+],
+"hbo:1166": [
+[
+"mann war",
+1
+]
+],
+"hbo:1167": [
+[
+"draam meeschder",
+1
+]
+],
+"hbo:1168": [
+[
+"baal",
+10
+]
+],
+"hbo:1189": [
+[
+"baal zefon",
+2
+]
+],
+"hbo:1197": [
+[
+"hot gebrennt",
+1
+],
+[
+"verbrennt",
+1
+]
+],
+"hbo:1208": [
+[
+"mauere",
+1
+]
+],
+"hbo:1215": [
+[
+"hawwe devun",
+1
+]
+],
+"hbo:1219b": [
+[
+"uumeeglich",
+1
+]
+],
+"hbo:1234": [
+[
+"hot gspalde",
+1
+],
+[
+"deil",
+1
+],
+[
+"hot gedeilt",
+1
+],
+[
+"verrisse",
+1
+]
+],
+"hbo:1237": [
+[
+"ewene",
+1
+],
+[
+"däler",
+1
+]
+],
+"hbo:1240": [
+[
+"priife",
+1
+]
+],
+"hbo:1241": [
+[
+"rinner",
+4
+]
+],
+"hbo:1242": [
+[
+"morge",
+15
+],
+[
+"morge frieh",
+2
+]
+],
+"hbo:1245": [
+[
+"hot wolle",
+1
+],
+[
+"hot gebet",
+1
+]
+],
+"hbo:1250": [
+[
+"korn",
+2
+]
+],
+"hbo:1254": [
+[
+"hot gschaffe",
+4
+],
+[
+"gschaffe hot",
+1
+],
+[
+"gschaffe hab",
+1
+],
+[
+"gedaa worre",
+1
+]
+],
+"hbo:1259": [
+[
+"hachel",
+8
+],
+[
+"hachelstää",
+1
+]
+],
+"hbo:1262": [
+[
+"hot gesse",
+1
+]
+],
+"hbo:1272": [
+[
+"fortgerennt",
+1
+],
+[
+"flicht",
+1
+],
+[
+"is fortgerennt",
+1
+],
+[
+"abghaue",
+1
+]
+],
+"hbo:1277": [
+[
+"dicke",
+1
+],
+[
+"fett",
+1
+]
+],
+"hbo:1280": [
+[
+"riggel",
+1
+]
+],
+"hbo:1285": [
+[
+"bund",
+39
+]
+],
+"hbo:1288": [
+[
+"hot gsegent",
+11
+],
+[
+"segne",
+5
+],
+[
+"will segne",
+3
+],
+[
+"gsegent soi",
+2
+],
+[
+"segnet",
+2
+],
+[
+"solle gsegent werre",
+1
+],
+[
+"gelobt soi",
+1
+],
+[
+"werr ich werklich segne",
+1
+]
+],
+"hbo:1293": [
+[
+"sege",
+6
+],
+[
+"gschenk",
+2
+],
+[
+"seche",
+2
+]
+],
+"hbo:1300": [
+[
+"geblitzt",
+1
+]
+],
+"hbo:1310": [
+[
+"gekocht",
+1
+]
+],
+"hbo:1311": [
+[
+"gekocht",
+1
+]
+],
+"hbo:1320": [
+[
+"fleesch",
+13
+],
+[
+"lebt",
+5
+],
+[
+"lebewese",
+2
+],
+[
+"mensche diere",
+1
+],
+[
+"vorhaut",
+1
+],
+[
+"fett",
+1
+],
+[
+"mager",
+1
+],
+[
+"fleeschkessel",
+1
+]
+],
+"hbo:1322": [
+[
+"schand",
+1
+]
+],
+"hbo:1323": [
+[
+"dochder",
+12
+],
+[
+"dechder",
+6
+],
+[
+"fraa",
+1
+]
+],
+"hbo:1328": [
+[
+"bethuël",
+3
+]
+],
+"hbo:1339": [
+[
+"batseba",
+1
+]
+],
+"hbo:1342": [
+[
+"hoch herrlich",
+2
+]
+],
+"hbo:1363": [
+[
+"groß",
+1
+]
+],
+"hbo:1366": [
+[
+"land",
+1
+],
+[
+"ägypte",
+1
+]
+],
+"hbo:1368": [
+[
+"kerl",
+2
+],
+[
+"starke soldade",
+1
+],
+[
+"soldade",
+1
+],
+[
+"starker",
+1
+]
+],
+"hbo:1369": [
+[
+"gewunne",
+1
+]
+],
+"hbo:1375": [
+[
+"becher",
+2
+]
+],
+"hbo:1376": [
+[
+"herr",
+1
+]
+],
+"hbo:1377": [
+[
+"känichsmudder",
+1
+]
+],
+"hbo:1391": [
+[
+"gibeon",
+7
+]
+],
+"hbo:1396": [
+[
+"is gstieche",
+1
+]
+],
+"hbo:1397": [
+[
+"mann",
+1
+]
+],
+"hbo:1404": [
+[
+"herrin",
+3
+]
+],
+"hbo:1406": [
+[
+"dach",
+3
+]
+],
+"hbo:1413a": [
+[
+"hawwe gschnitte",
+1
+]
+],
+"hbo:1415": [
+[
+"ufer",
+1
+]
+],
+"hbo:1416": [
+[
+"raubzüg",
+4
+],
+[
+"raubzug",
+1
+]
+],
+"hbo:1419": [
+[
+"große",
+8
+],
+[
+"großes",
+6
+],
+[
+"laut",
+3
+],
+[
+"großi",
+3
+],
+[
+"groß",
+3
+],
+[
+"äldere",
+2
+],
+[
+"lauder",
+2
+],
+[
+"greßere",
+1
+]
+],
+"hbo:1423": [
+[
+"junge",
+1
+]
+],
+"hbo:1431": [
+[
+"groß worre",
+3
+],
+[
+"groß mache",
+1
+],
+[
+"is gewachse",
+1
+],
+[
+"is groß worre",
+1
+],
+[
+"will greßer",
+1
+],
+[
+"bischt groß",
+1
+]
+],
+"hbo:1433": [
+[
+"große",
+1
+]
+],
+"hbo:1439": [
+[
+"gideon",
+13
+]
+],
+"hbo:1470": [
+[
+"gosan",
+1
+]
+],
+"hbo:1471": [
+[
+"velger",
+13
+],
+[
+"volk",
+12
+]
+],
+"hbo:1478": [
+[
+"schnaufer gemacht",
+2
+],
+[
+"soll umkumme",
+1
+]
+],
+"hbo:1481": [
+[
+"wohnt",
+1
+]
+],
+"hbo:1492": [
+[
+"schoofsfell",
+2
+]
+],
+"hbo:1512": [
+[
+"bauch",
+1
+]
+],
+"hbo:1516": [
+[
+"dal",
+1
+]
+],
+"hbo:1537": [
+[
+"gilgal",
+4
+]
+],
+"hbo:1538": [
+[
+"jeden",
+1
+]
+],
+"hbo:1540": [
+[
+"hot weggfiehrt",
+2
+],
+[
+"hawwe gheert",
+1
+]
+],
+"hbo:1544": [
+[
+"gätze",
+1
+]
+],
+"hbo:1548": [
+[
+"rasiert",
+1
+]
+],
+"hbo:1551": [
+[
+"galiläa",
+1
+]
+],
+"hbo:1555": [
+[
+"goliat",
+1
+]
+],
+"hbo:1558": [
+[
+"wege",
+1
+]
+],
+"hbo:1568": [
+[
+"gilead",
+4
+]
+],
+"hbo:1571": [
+[
+"aa",
+26
+],
+[
+"un",
+4
+],
+[
+"guck",
+2
+],
+[
+"jetzt",
+1
+],
+[
+"aa net",
+1
+],
+[
+"guck aa",
+1
+],
+[
+"sogar",
+1
+],
+[
+"schun frieher",
+1
+]
+],
+"hbo:1573": [
+[
+"binse",
+1
+]
+],
+"hbo:1580": [
+[
+"is entwehnt worre",
+1
+],
+[
+"entwehnt worre",
+1
+]
+],
+"hbo:1581": [
+[
+"kamele",
+5
+]
+],
+"hbo:1588": [
+[
+"garde",
+11
+]
+],
+"hbo:1589": [
+[
+"sollscht stehle",
+1
+]
+],
+"hbo:1613": [
+[
+"zypresseholz",
+1
+]
+],
+"hbo:1616": [
+[
+"fremder",
+1
+],
+[
+"fremde",
+1
+]
+],
+"hbo:1622": [
+[
+"girgaschiter",
+1
+]
+],
+"hbo:1644": [
+[
+"hot fortgejagt",
+1
+],
+[
+"jag fort",
+1
+],
+[
+"werd fortjage",
+1
+],
+[
+"jagt fort",
+1
+]
+],
+"hbo:1648": [
+[
+"gersom",
+1
+]
+],
+"hbo:1653": [
+[
+"reeche",
+2
+]
+],
+"hbo:1657": [
+[
+"gosen",
+3
+]
+],
+"hbo:1660": [
+[
+"woikelder",
+1
+]
+],
+"hbo:1661": [
+[
+"gat",
+1
+]
+],
+"hbo:1681": [
+[
+"schlecht",
+1
+]
+],
+"hbo:1688a": [
+[
+"debir",
+1
+]
+],
+"hbo:1692": [
+[
+"hält",
+1
+],
+[
+"hawwe oigholt",
+1
+]
+],
+"hbo:1696": [
+[
+"gsacht",
+15
+],
+[
+"hot geredt",
+11
+],
+[
+"hot gsacht",
+4
+],
+[
+"geredt",
+4
+],
+[
+"versproche",
+3
+],
+[
+"saach",
+3
+],
+[
+"gsacht hot",
+2
+],
+[
+"redde",
+2
+]
+],
+"hbo:1697": [
+[
+"werter",
+15
+],
+[
+"wort",
+12
+],
+[
+"gsacht",
+8
+],
+[
+"des",
+3
+],
+[
+"sach",
+3
+],
+[
+"sache",
+2
+],
+[
+"dodenooch",
+1
+],
+[
+"bscheid",
+1
+]
+],
+"hbo:1698": [
+[
+"pescht",
+2
+]
+],
+"hbo:1706": [
+[
+"honich",
+4
+]
+],
+"hbo:1710": [
+[
+"fisch",
+2
+]
+],
+"hbo:1715": [
+[
+"korn",
+1
+]
+],
+"hbo:1732": [
+[
+"david",
+40
+]
+],
+"hbo:1755": [
+[
+"gschlecht",
+4
+],
+[
+"zeide",
+1
+],
+[
+"gschlecht gschlecht",
+1
+]
+],
+"hbo:1766": [
+[
+"gequält",
+1
+]
+],
+"hbo:1767": [
+[
+"heischrecke",
+1
+]
+],
+"hbo:1768": [
+[
+"nämlich",
+1
+],
+[
+"wo",
+1
+]
+],
+"hbo:1785": [
+[
+"belagerungswäll",
+1
+]
+],
+"hbo:1792": [
+[
+"zerschlaache worre",
+1
+],
+[
+"zerschlaache",
+1
+]
+],
+"hbo:1800": [
+[
+"armselich",
+1
+]
+],
+"hbo:1818": [
+[
+"blut",
+10
+]
+],
+"hbo:1823": [
+[
+"gleich",
+1
+]
+],
+"hbo:1826": [
+[
+"bleib stehe",
+1
+],
+[
+"is stehe gebliwwe",
+1
+]
+],
+"hbo:1826a": [
+[
+"seid ruhich",
+1
+]
+],
+"hbo:1834": [
+[
+"damaskus",
+1
+]
+],
+"hbo:1835": [
+[
+"dan",
+3
+]
+],
+"hbo:1847": [
+[
+"erkenntnis",
+2
+]
+],
+"hbo:1847b": [
+[
+"erkenntnis",
+1
+]
+],
+"hbo:1851": [
+[
+"magere",
+2
+],
+[
+"mager",
+1
+],
+[
+"feines",
+1
+],
+[
+"ganz fein",
+1
+]
+],
+"hbo:1854": [
+[
+"staab war",
+1
+]
+],
+"hbo:1856": [
+[
+"stech dot",
+1
+],
+[
+"stechen dot",
+1
+]
+],
+"hbo:1863": [
+[
+"disdle",
+1
+]
+],
+"hbo:1870": [
+[
+"weg",
+15
+],
+[
+"wege",
+4
+],
+[
+"daachreise",
+3
+],
+[
+"durch",
+1
+],
+[
+"uf weg",
+1
+],
+[
+"unnerwegs",
+1
+]
+],
+"hbo:1875": [
+[
+"frooche",
+1
+],
+[
+"hot gfroocht",
+1
+],
+[
+"lerne",
+1
+]
+],
+"hbo:1876": [
+[
+"soll wachse losse",
+1
+]
+],
+"hbo:1877": [
+[
+"grienes",
+1
+]
+],
+"hbo:1882": [
+[
+"gsetz",
+1
+]
+],
+"hbo:1886": [
+[
+"dothan",
+2
+]
+],
+"hbo:1886a": [
+[
+"de",
+173
+],
+[
+"die",
+170
+],
+[
+"vum",
+50
+],
+[
+"s",
+48
+],
+[
+"des",
+30
+],
+[
+"dem",
+21
+],
+[
+"em",
+20
+],
+[
+"heit",
+20
+]
+],
+"hbo:1886b": [
+[
+"ob",
+10
+],
+[
+"doch",
+1
+],
+[
+"willscht",
+1
+],
+[
+"hot",
+1
+],
+[
+"hawwe",
+1
+],
+[
+"oder",
+1
+],
+[
+"net",
+1
+]
+],
+"hbo:1886c": [
+[
+"nooch",
+18
+],
+[
+"ins",
+6
+],
+[
+"in",
+6
+],
+[
+"uf",
+6
+],
+[
+"naus",
+2
+],
+[
+"noch",
+2
+],
+[
+"noikummscht",
+2
+],
+[
+"zum nuf",
+1
+]
+],
+"hbo:1886d": [
+[
+"se",
+24
+],
+[
+"ere",
+20
+],
+[
+"s",
+14
+],
+[
+"ihr",
+12
+],
+[
+"ihrer",
+7
+],
+[
+"ihrm",
+7
+],
+[
+"ihrn",
+5
+],
+[
+"drin",
+5
+]
+],
+"hbo:1886j": [
+[
+"mers",
+1
+],
+[
+"draam",
+1
+],
+[
+"runner",
+1
+]
+],
+"hbo:1904": [
+[
+"hagar",
+10
+]
+],
+"hbo:1930a": [
+[
+"en",
+35
+],
+[
+"s",
+8
+],
+[
+"em",
+7
+],
+[
+"soin",
+5
+],
+[
+"soim",
+3
+],
+[
+"soiner",
+2
+],
+[
+"ihrer",
+1
+],
+[
+"anner",
+1
+]
+],
+"hbo:1931": [
+[
+"er",
+33
+],
+[
+"der",
+11
+],
+[
+"dem",
+7
+],
+[
+"des",
+7
+],
+[
+"s",
+4
+],
+[
+"se",
+3
+],
+[
+"dere",
+2
+],
+[
+"äner",
+1
+]
+],
+"hbo:1931a": [
+[
+"sie",
+3
+],
+[
+"s",
+3
+],
+[
+"se",
+2
+],
+[
+"des",
+2
+],
+[
+"is",
+2
+],
+[
+"die",
+1
+],
+[
+"dem",
+1
+],
+[
+"er",
+1
+]
+],
+"hbo:1933a": [
+[
+"sei",
+1
+]
+],
+"hbo:1944": [
+[
+"hoham",
+1
+]
+],
+"hbo:1954": [
+[
+"hoschea",
+1
+]
+],
+"hbo:1958b": [
+[
+"soine",
+1
+]
+],
+"hbo:1961": [
+[
+"war",
+24
+],
+[
+"is worre",
+23
+],
+[
+"soll soi",
+9
+],
+[
+"is",
+8
+],
+[
+"ware",
+6
+],
+[
+"sollscht soi",
+5
+],
+[
+"is kumme",
+5
+],
+[
+"solle soi",
+4
+]
+],
+"hbo:1964": [
+[
+"tembel",
+1
+]
+],
+"hbo:1980": [
+[
+"geh",
+15
+],
+[
+"is gange",
+8
+],
+[
+"is hiegange",
+7
+],
+[
+"geht",
+6
+],
+[
+"gehe",
+4
+],
+[
+"sin gange",
+4
+],
+[
+"soll gehe",
+4
+],
+[
+"is fortgange",
+3
+]
+],
+"hbo:1984a": [
+[
+"lobe",
+1
+],
+[
+"lob",
+1
+],
+[
+"gelobt",
+1
+]
+],
+"hbo:1988": [
+[
+"näher",
+1
+],
+[
+"do",
+1
+]
+],
+"hbo:1992": [
+[
+"die",
+6
+],
+[
+"se",
+5
+],
+[
+"sie",
+3
+],
+[
+"dere",
+1
+],
+[
+"des",
+1
+],
+[
+"die männer",
+1
+],
+[
+"denne",
+1
+]
+],
+"hbo:1995": [
+[
+"viele",
+1
+],
+[
+"vun",
+1
+],
+[
+"rausche",
+1
+],
+[
+"leit",
+1
+]
+],
+"hbo:2000": [
+[
+"hot durchenanner gebrocht",
+1
+]
+],
+"hbo:2004": [
+[
+"ene",
+2
+]
+],
+"hbo:2005": [
+[
+"guck",
+4
+],
+[
+"wann",
+1
+]
+],
+"hbo:2007": [
+[
+"die",
+1
+],
+[
+"drin",
+1
+]
+],
+"hbo:2008": [
+[
+"do",
+2
+],
+[
+"do her",
+2
+],
+[
+"jetzt",
+1
+]
+],
+"hbo:2009": [
+[
+"guck",
+49
+],
+[
+"do",
+7
+],
+[
+"do bin",
+3
+],
+[
+"jetzt",
+2
+],
+[
+"emol",
+1
+],
+[
+"guckt",
+1
+],
+[
+"war",
+1
+]
+],
+"hbo:2013": [
+[
+"hot zur ruh gebrocht",
+1
+]
+],
+"hbo:2015": [
+[
+"hie her zuckt",
+1
+],
+[
+"is worre",
+1
+],
+[
+"hawwe annerscht iwwerlegt",
+1
+],
+[
+"is gerollt",
+1
+],
+[
+"hot umgschmisse",
+1
+]
+],
+"hbo:2022": [
+[
+"berg",
+19
+],
+[
+"berge",
+3
+],
+[
+"berchland",
+3
+],
+[
+"hiwwel",
+1
+]
+],
+"hbo:2026": [
+[
+"umbringe",
+2
+],
+[
+"umgebrocht",
+2
+],
+[
+"bring um",
+1
+],
+[
+"bringe um",
+1
+]
+],
+"hbo:2029": [
+[
+"is schwanger worre",
+6
+],
+[
+"schwanger",
+2
+]
+],
+"hbo:2030": [
+[
+"schwanger",
+1
+]
+],
+"hbo:2032": [
+[
+"schwanger",
+1
+]
+],
+"hbo:2048": [
+[
+"hot lusdich gemacht",
+1
+]
+],
+"hbo:2050b": [
+[
+"un",
+1775
+],
+[
+"do",
+263
+],
+[
+"awwer",
+106
+],
+[
+"dann",
+60
+],
+[
+"so",
+44
+],
+[
+"wie",
+31
+],
+[
+"oder",
+11
+],
+[
+"mit",
+7
+]
+],
+"hbo:2050c": [
+[
+"soi",
+142
+],
+[
+"em",
+121
+],
+[
+"en",
+72
+],
+[
+"soim",
+63
+],
+[
+"soine",
+49
+],
+[
+"soin",
+41
+],
+[
+"er",
+28
+],
+[
+"soiner",
+21
+]
+],
+"hbo:2050d": [
+[
+"un",
+2
+]
+],
+"hbo:2063": [
+[
+"des",
+20
+],
+[
+"do",
+6
+],
+[
+"dere",
+4
+],
+[
+"die",
+2
+],
+[
+"se",
+1
+],
+[
+"anner",
+1
+],
+[
+"dodemit",
+1
+],
+[
+"dem",
+1
+]
+],
+"hbo:2074": [
+[
+"sebulon",
+2
+]
+],
+"hbo:2076": [
+[
+"opfere",
+1
+],
+[
+"hawwe geopfert",
+1
+]
+],
+"hbo:2077": [
+[
+"passahopfer",
+1
+],
+[
+"dankopfer",
+1
+]
+],
+"hbo:2088": [
+[
+"des",
+24
+],
+[
+"do",
+15
+],
+[
+"dem",
+12
+],
+[
+"heit",
+7
+],
+[
+"dere",
+5
+],
+[
+"der",
+4
+],
+[
+"die",
+4
+],
+[
+"so",
+2
+]
+],
+"hbo:2091": [
+[
+"goldene",
+7
+],
+[
+"gold",
+1
+]
+],
+"hbo:2100": [
+[
+"fließe",
+3
+]
+],
+"hbo:2108": [
+[
+"außer",
+2
+]
+],
+"hbo:2115": [
+[
+"hot ausgedrickt",
+1
+]
+],
+"hbo:2132": [
+[
+"eelbaamblatt",
+1
+]
+],
+"hbo:2142": [
+[
+"denk",
+4
+],
+[
+"hot gedenkt",
+2
+],
+[
+"denk an",
+2
+],
+[
+"sin oigfalle",
+1
+],
+[
+"hab gedenkt",
+1
+],
+[
+"denkt an",
+1
+]
+],
+"hbo:2143": [
+[
+"denke",
+1
+]
+],
+"hbo:2145": [
+[
+"männche",
+2
+],
+[
+"männlich",
+2
+],
+[
+"mann",
+1
+],
+[
+"männliches",
+1
+]
+],
+"hbo:2161": [
+[
+"vornemme",
+1
+]
+],
+"hbo:2173": [
+[
+"beschde",
+1
+]
+],
+"hbo:2176": [
+[
+"gsang",
+1
+]
+],
+"hbo:2180": [
+[
+"schwanz",
+1
+]
+],
+"hbo:2181": [
+[
+"sin noochgeloffe hur",
+1
+],
+[
+"is hur",
+1
+]
+],
+"hbo:2184": [
+[
+"untreie",
+1
+]
+],
+"hbo:2185": [
+[
+"hur",
+2
+]
+],
+"hbo:2188": [
+[
+"schweiß",
+1
+]
+],
+"hbo:2199": [
+[
+"hawwe gebrillt",
+1
+],
+[
+"sin hergerufe worre",
+1
+]
+],
+"hbo:2203": [
+[
+"pech",
+1
+]
+],
+"hbo:2204": [
+[
+"alt worre",
+3
+],
+[
+"is alt worre",
+1
+]
+],
+"hbo:2205": [
+[
+"äldschde",
+5
+],
+[
+"ältschde",
+3
+],
+[
+"alt",
+2
+],
+[
+"alde",
+1
+]
+],
+"hbo:2208": [
+[
+"alder",
+2
+]
+],
+"hbo:2209": [
+[
+"alt",
+1
+]
+],
+"hbo:2219": [
+[
+"hot gstreut",
+1
+]
+],
+"hbo:2232": [
+[
+"bringe",
+1
+],
+[
+"gsät",
+1
+]
+],
+"hbo:2233": [
+[
+"noochkumme",
+24
+],
+[
+"same",
+2
+],
+[
+"saat",
+1
+]
+],
+"hbo:2236": [
+[
+"hot gschmisse",
+1
+],
+[
+"hot gspritzt",
+1
+],
+[
+"solle spritze",
+1
+]
+],
+"hbo:2239": [
+[
+"spann",
+1
+]
+],
+"hbo:2244": [
+[
+"hawwe sich versteckt",
+1
+],
+[
+"hab mich versteckt",
+1
+]
+],
+"hbo:2249": [
+[
+"habor",
+1
+]
+],
+"hbo:2250": [
+[
+"wunde",
+1
+]
+],
+"hbo:2251": [
+[
+"gedrosche",
+1
+]
+],
+"hbo:2256": [
+[
+"seiler",
+1
+]
+],
+"hbo:2263": [
+[
+"hot umarmt",
+1
+]
+],
+"hbo:2275": [
+[
+"hebron",
+6
+]
+],
+"hbo:2280": [
+[
+"hot gsattelt",
+1
+]
+],
+"hbo:2282": [
+[
+"fescht",
+2
+]
+],
+"hbo:2287": [
+[
+"fescht feire",
+1
+]
+],
+"hbo:2290a": [
+[
+"schärz",
+1
+]
+],
+"hbo:2296": [
+[
+"gebunne",
+1
+]
+],
+"hbo:2308": [
+[
+"hawwe ufgheert",
+1
+],
+[
+"ufgheert",
+1
+],
+[
+"loss ruh",
+1
+]
+],
+"hbo:2310": [
+[
+"verlosse",
+1
+]
+],
+"hbo:2315": [
+[
+"schlofkammer",
+1
+]
+],
+"hbo:2319": [
+[
+"neier",
+1
+],
+[
+"neie",
+1
+]
+],
+"hbo:2320": [
+[
+"monat",
+18
+],
+[
+"vum",
+1
+]
+],
+"hbo:2332": [
+[
+"eva",
+1
+]
+],
+"hbo:2340": [
+[
+"heviter",
+2
+]
+],
+"hbo:2342a": [
+[
+"is verwundt worre",
+1
+]
+],
+"hbo:2344": [
+[
+"sand",
+3
+]
+],
+"hbo:2346": [
+[
+"mauer",
+3
+]
+],
+"hbo:2351": [
+[
+"naus",
+2
+],
+[
+"auße",
+1
+],
+[
+"drauße",
+1
+]
+],
+"hbo:2388": [
+[
+"sei stark",
+2
+],
+[
+"halt fescht",
+1
+],
+[
+"schlimm",
+1
+],
+[
+"hot gepackt",
+1
+],
+[
+"verstocke",
+1
+],
+[
+"seid mutich",
+1
+],
+[
+"hawwe ghalde",
+1
+],
+[
+"hot gewunne",
+1
+]
+],
+"hbo:2389": [
+[
+"starki",
+2
+],
+[
+"laut",
+1
+],
+[
+"stark",
+1
+],
+[
+"stärger",
+1
+],
+[
+"starke",
+1
+],
+[
+"schlimm",
+1
+]
+],
+"hbo:2390": [
+[
+"immer",
+1
+]
+],
+"hbo:2392": [
+[
+"stark",
+1
+]
+],
+"hbo:2398": [
+[
+"gsindicht",
+3
+],
+[
+"hab gsindicht",
+1
+],
+[
+"hot gedaa",
+1
+],
+[
+"verfiehrt",
+1
+]
+],
+"hbo:2399": [
+[
+"fehler",
+1
+]
+],
+"hbo:2401": [
+[
+"sind",
+2
+]
+],
+"hbo:2403": [
+[
+"sind",
+4
+],
+[
+"sinde",
+2
+]
+],
+"hbo:2406": [
+[
+"wääz",
+1
+]
+],
+"hbo:2416": [
+[
+"lewe",
+13
+],
+[
+"wohr lebt",
+4
+],
+[
+"leb",
+1
+],
+[
+"wohr leb",
+1
+]
+],
+"hbo:2416a": [
+[
+"lewendiche",
+6
+],
+[
+"lebt",
+5
+],
+[
+"lewendiches",
+1
+],
+[
+"diere",
+1
+],
+[
+"lebscht",
+1
+],
+[
+"gelebt",
+1
+]
+],
+"hbo:2416c": [
+[
+"diere",
+6
+],
+[
+"viech",
+2
+],
+[
+"alles",
+1
+],
+[
+"wilde diere",
+1
+]
+],
+"hbo:2421": [
+[
+"lewe bleiwe",
+2
+],
+[
+"lewe",
+2
+],
+[
+"lebt",
+1
+],
+[
+"alt worre",
+1
+],
+[
+"lewe halt",
+1
+],
+[
+"is widder lewendich worre",
+1
+],
+[
+"losst lewe",
+1
+],
+[
+"bleibscht lewe",
+1
+]
+],
+"hbo:2428": [
+[
+"kriegsvolk",
+3
+],
+[
+"starker",
+2
+],
+[
+"starke",
+1
+]
+],
+"hbo:2436": [
+[
+"arm",
+1
+]
+],
+"hbo:2449": [
+[
+"lischdich umgehe",
+1
+]
+],
+"hbo:2450": [
+[
+"gscheide",
+1
+],
+[
+"gscheit",
+1
+],
+[
+"gscheiter",
+1
+]
+],
+"hbo:2461": [
+[
+"milch",
+3
+]
+],
+"hbo:2470": [
+[
+"leide losse",
+1
+]
+],
+"hbo:2472": [
+[
+"draam",
+14
+],
+[
+"dreem",
+6
+],
+[
+"draam meeschder",
+1
+]
+],
+"hbo:2474": [
+[
+"fenschder",
+1
+]
+],
+"hbo:2476": [
+[
+"verlore",
+1
+]
+],
+"hbo:2477": [
+[
+"halach",
+1
+]
+],
+"hbo:2483": [
+[
+"krankheit",
+1
+]
+],
+"hbo:2490": [
+[
+"aagfange hawwe",
+1
+],
+[
+"aafang",
+1
+],
+[
+"hawwe aagfange",
+1
+]
+],
+"hbo:2490a": [
+[
+"is durchbohrt worre",
+1
+]
+],
+"hbo:2491": [
+[
+"dot",
+1
+]
+],
+"hbo:2492a": [
+[
+"hot ghabt",
+3
+],
+[
+"hab ghabt",
+3
+],
+[
+"gedraamt hab",
+1
+],
+[
+"hot draam ghabt",
+1
+],
+[
+"hawwe mer ghabt",
+1
+],
+[
+"gedraamt",
+1
+]
+],
+"hbo:2498": [
+[
+"gewechselt",
+1
+]
+],
+"hbo:2502a": [
+[
+"waffe",
+1
+]
+],
+"hbo:2504": [
+[
+"leib",
+1
+]
+],
+"hbo:2506": [
+[
+"deil",
+1
+]
+],
+"hbo:2513a": [
+[
+"glatt stell",
+1
+]
+],
+"hbo:2526": [
+[
+"ham",
+3
+]
+],
+"hbo:2527": [
+[
+"hitz",
+1
+]
+],
+"hbo:2530": [
+[
+"sollscht hawwe wolle",
+2
+],
+[
+"schää",
+1
+],
+[
+"aagenehm",
+1
+]
+],
+"hbo:2530a": [
+[
+"beschde",
+1
+]
+],
+"hbo:2534": [
+[
+"zorn",
+1
+]
+],
+"hbo:2543": [
+[
+"esel",
+6
+]
+],
+"hbo:2549": [
+[
+"fimfde",
+2
+]
+],
+"hbo:2550": [
+[
+"hot mitleid ghabt",
+1
+],
+[
+"mitleid ghabt hot",
+1
+]
+],
+"hbo:2555": [
+[
+"gewalt",
+1
+],
+[
+"uurecht",
+1
+],
+[
+"unrecht",
+1
+]
+],
+"hbo:2557": [
+[
+"gsäuertes",
+1
+]
+],
+"hbo:2560b": [
+[
+"hot aagschmiert",
+1
+]
+],
+"hbo:2563b": [
+[
+"lehm",
+1
+]
+],
+"hbo:2564": [
+[
+"erdpech",
+1
+]
+],
+"hbo:2568": [
+[
+"fimf",
+4
+],
+[
+"fuffzehde",
+2
+],
+[
+"fuffzeh",
+1
+],
+[
+"fimfunsiwwzich",
+1
+],
+[
+"hunnertfimfunsiwwzich",
+1
+],
+[
+"fimfunzwanzichschde",
+1
+]
+],
+"hbo:2571": [
+[
+"kampfbereit",
+1
+]
+],
+"hbo:2572": [
+[
+"fuffzich",
+1
+],
+[
+"hunnertfuffzich",
+1
+],
+[
+"vierhunnertfuffzich",
+1
+],
+[
+"zweeunfuffzich",
+1
+]
+],
+"hbo:2573": [
+[
+"schlauch",
+3
+]
+],
+"hbo:2574": [
+[
+"hamat",
+1
+]
+],
+"hbo:2580": [
+[
+"gnad",
+7
+]
+],
+"hbo:2583": [
+[
+"hawwe lager ufgschlaache",
+6
+],
+[
+"lager ufschlaache",
+1
+],
+[
+"sollt lager ufschlaache",
+1
+],
+[
+"lager ghabt",
+1
+],
+[
+"hot lager ufgschlaache",
+1
+]
+],
+"hbo:2590": [
+[
+"hawwe oibalsamiert",
+1
+]
+],
+"hbo:2595": [
+[
+"speer",
+2
+]
+],
+"hbo:2603": [
+[
+"hot gnad gewwe",
+1
+],
+[
+"soll gnädich",
+1
+],
+[
+"erbarme hawwe",
+1
+]
+],
+"hbo:2617": [
+[
+"gnad",
+3
+],
+[
+"gnädich",
+1
+]
+],
+"hbo:2623": [
+[
+"fromme",
+1
+]
+],
+"hbo:2636": [
+[
+"kerniches",
+1
+]
+],
+"hbo:2637": [
+[
+"war wenicher worre",
+1
+],
+[
+"geht aus",
+1
+],
+[
+"ausgange",
+1
+]
+],
+"hbo:2649": [
+[
+"hascht",
+1
+]
+],
+"hbo:2654": [
+[
+"gfalle hot",
+1
+],
+[
+"hot gewollt",
+1
+]
+],
+"hbo:2656": [
+[
+"was will",
+1
+]
+],
+"hbo:2658": [
+[
+"auszuspioniere",
+1
+]
+],
+"hbo:2673": [
+[
+"hot ufgedeilt",
+3
+]
+],
+"hbo:2676": [
+[
+"midde",
+1
+]
+],
+"hbo:2677": [
+[
+"midde",
+2
+]
+],
+"hbo:2689": [
+[
+"trompete",
+1
+]
+],
+"hbo:2691": [
+[
+"hof",
+1
+]
+],
+"hbo:2706": [
+[
+"gsetze",
+3
+],
+[
+"ordnung",
+1
+]
+],
+"hbo:2708": [
+[
+"gsetze",
+3
+],
+[
+"ordnunge",
+2
+]
+],
+"hbo:2717": [
+[
+"war ufgetrocknet",
+1
+],
+[
+"trocke",
+1
+]
+],
+"hbo:2719": [
+[
+"schwert",
+16
+],
+[
+"schwerder",
+1
+]
+],
+"hbo:2722": [
+[
+"horeb",
+2
+]
+],
+"hbo:2724": [
+[
+"trockene bodde",
+2
+],
+[
+"trockene land",
+1
+],
+[
+"trockenem land",
+1
+]
+],
+"hbo:2729": [
+[
+"hot geziddert",
+2
+],
+[
+"hawwe ziddernd umgedreht",
+1
+]
+],
+"hbo:2730": [
+[
+"ziddert",
+1
+]
+],
+"hbo:2734": [
+[
+"is worre",
+4
+],
+[
+"is bees worre",
+2
+],
+[
+"ärgert",
+1
+],
+[
+"is wiedich worre",
+1
+]
+],
+"hbo:2747": [
+[
+"grabstichel",
+1
+]
+],
+"hbo:2748": [
+[
+"wohrsager",
+4
+]
+],
+"hbo:2750": [
+[
+"ganz",
+1
+]
+],
+"hbo:2758": [
+[
+"pfliege",
+1
+]
+],
+"hbo:2763": [
+[
+"sollscht ganz gar ausrotte",
+1
+],
+[
+"ganz un gar ausgerott",
+1
+]
+],
+"hbo:2771a": [
+[
+"haran",
+3
+]
+],
+"hbo:2778": [
+[
+"verspott",
+1
+]
+],
+"hbo:2779": [
+[
+"winder",
+1
+]
+],
+"hbo:2781": [
+[
+"schand",
+1
+]
+],
+"hbo:2790a": [
+[
+"ruhich",
+1
+]
+],
+"hbo:2791": [
+[
+"häämlich",
+1
+]
+],
+"hbo:2803": [
+[
+"hot aagerechent",
+1
+],
+[
+"hawwe ghalde",
+1
+]
+],
+"hbo:2820": [
+[
+"hoscht zurickghalde",
+1
+],
+[
+"zurickghalde hoscht",
+1
+]
+],
+"hbo:2821": [
+[
+"schwarz worre",
+1
+]
+],
+"hbo:2822": [
+[
+"dunkelheit",
+6
+],
+[
+"dunkel",
+2
+],
+[
+"stockdunkel",
+1
+]
+],
+"hbo:2850": [
+[
+"hethiter",
+5
+]
+],
+"hbo:2859a": [
+[
+"schwiegervadder",
+1
+]
+],
+"hbo:2865": [
+[
+"sei mutlos",
+1
+]
+],
+"hbo:2876": [
+[
+"leibwächder",
+3
+],
+[
+"leibwach",
+1
+]
+],
+"hbo:2881": [
+[
+"hawwe gedunkt",
+1
+],
+[
+"kumme",
+1
+],
+[
+"hot sich unnergedaucht",
+1
+]
+],
+"hbo:2883": [
+[
+"is noigange",
+1
+],
+[
+"is versunke",
+1
+]
+],
+"hbo:2885": [
+[
+"siegelring",
+1
+]
+],
+"hbo:2888": [
+[
+"tabbat",
+1
+]
+],
+"hbo:2889": [
+[
+"rääne",
+2
+]
+],
+"hbo:2891": [
+[
+"bischt rään",
+1
+],
+[
+"rään",
+1
+],
+[
+"war rään",
+1
+]
+],
+"hbo:2896": [
+[
+"gut",
+12
+],
+[
+"gude",
+6
+],
+[
+"besser",
+3
+],
+[
+"schää",
+3
+],
+[
+"gutes",
+2
+],
+[
+"gfällt",
+1
+],
+[
+"gudes",
+1
+],
+[
+"guder",
+1
+]
+],
+"hbo:2896b": [
+[
+"gude",
+1
+]
+],
+"hbo:2904": [
+[
+"hot gschmisse",
+1
+]
+],
+"hbo:2909": [
+[
+"schießt",
+1
+]
+],
+"hbo:2912": [
+[
+"hot verriwwe",
+1
+]
+],
+"hbo:2916": [
+[
+"dreck",
+2
+]
+],
+"hbo:2919": [
+[
+"tau",
+5
+]
+],
+"hbo:2932": [
+[
+"unräänichkeit",
+1
+]
+],
+"hbo:2934": [
+[
+"hot verscharrt",
+1
+]
+],
+"hbo:2945": [
+[
+"kinner",
+2
+],
+[
+"kläne kinner",
+1
+]
+],
+"hbo:2962": [
+[
+"bevor",
+4
+],
+[
+"noch",
+2
+],
+[
+"noch net",
+1
+]
+],
+"hbo:2963": [
+[
+"ganz bstimmt vunannergerisse",
+1
+]
+],
+"hbo:2965": [
+[
+"frisch abgerobbtes",
+1
+]
+],
+"hbo:2967a": [
+[
+"mer",
+49
+],
+[
+"moin",
+48
+],
+[
+"moi",
+48
+],
+[
+"mich",
+28
+],
+[
+"moim",
+21
+],
+[
+"mir",
+17
+],
+[
+"ich",
+15
+],
+[
+"moine",
+6
+]
+],
+"hbo:2974": [
+[
+"oiverstanne",
+1
+],
+[
+"sei gut",
+1
+]
+],
+"hbo:2975": [
+[
+"nil",
+9
+],
+[
+"fluss",
+1
+],
+[
+"de nil",
+1
+]
+],
+"hbo:2981": [
+[
+"hergebrocht",
+1
+]
+],
+"hbo:2983": [
+[
+"jebusiter",
+2
+]
+],
+"hbo:3001": [
+[
+"ufgetrocknet",
+1
+],
+[
+"trocke",
+1
+]
+],
+"hbo:3004": [
+[
+"trockene land",
+2
+],
+[
+"trockene bodde",
+2
+]
+],
+"hbo:3027": [
+[
+"hand",
+68
+],
+[
+"händ",
+12
+],
+[
+"durch",
+4
+],
+[
+"ufer",
+1
+],
+[
+"annere",
+1
+],
+[
+"macht",
+1
+],
+[
+"links",
+1
+],
+[
+"rechts",
+1
+]
+],
+"hbo:3028": [
+[
+"hand",
+1
+]
+],
+"hbo:3034": [
+[
+"dank",
+1
+]
+],
+"hbo:3045": [
+[
+"weeß",
+10
+],
+[
+"wisse",
+4
+],
+[
+"kenn",
+3
+],
+[
+"hawwe gemerkt",
+2
+],
+[
+"hot gewisst",
+2
+],
+[
+"hot gekimmert",
+2
+],
+[
+"hawwe gewisst",
+2
+],
+[
+"gut kann",
+1
+]
+],
+"hbo:3050": [
+[
+"herr",
+1
+]
+],
+"hbo:3051": [
+[
+"kummt",
+3
+],
+[
+"geb",
+1
+]
+],
+"hbo:3061": [
+[
+"juda",
+1
+]
+],
+"hbo:3063": [
+[
+"juda",
+14
+]
+],
+"hbo:3068": [
+[
+"herr",
+338
+],
+[
+"de herr",
+5
+],
+[
+"gott",
+1
+]
+],
+"hbo:3069": [
+[
+"herr",
+5
+]
+],
+"hbo:3083": [
+[
+"jonatan",
+1
+]
+],
+"hbo:3091": [
+[
+"josua",
+26
+]
+],
+"hbo:3097": [
+[
+"joab",
+1
+]
+],
+"hbo:3101": [
+[
+"joasch",
+3
+]
+],
+"hbo:3104": [
+[
+"widderhärner",
+1
+]
+],
+"hbo:3117": [
+[
+"daach",
+68
+],
+[
+"heit",
+17
+],
+[
+"daache",
+10
+],
+[
+"zeit",
+10
+],
+[
+"lang",
+3
+],
+[
+"daachreise",
+3
+],
+[
+"johre",
+2
+],
+[
+"erscht",
+2
+]
+],
+"hbo:3119": [
+[
+"am daach",
+2
+],
+[
+"daach",
+2
+]
+],
+"hbo:3123": [
+[
+"daab",
+4
+],
+[
+"die daab",
+1
+]
+],
+"hbo:3130": [
+[
+"joseph",
+57
+],
+[
+"em joseph",
+1
+],
+[
+"hot joseph",
+1
+]
+],
+"hbo:3162a": [
+[
+"mitnanner",
+3
+],
+[
+"mitenanner",
+1
+]
+],
+"hbo:3173": [
+[
+"äänziche",
+3
+]
+],
+"hbo:3176": [
+[
+"hot gewart",
+2
+]
+],
+"hbo:3196": [
+[
+"woi",
+1
+],
+[
+"woischläuch",
+1
+]
+],
+"hbo:3201": [
+[
+"hawwe känne",
+4
+],
+[
+"känne",
+3
+],
+[
+"kannscht",
+1
+],
+[
+"werre ganz sicher ferdich",
+1
+],
+[
+"kenne",
+1
+],
+[
+"kann",
+1
+]
+],
+"hbo:3205": [
+[
+"hot kriggt",
+5
+],
+[
+"kriggt hot",
+4
+],
+[
+"kriggt",
+3
+],
+[
+"krigge",
+2
+],
+[
+"is vadder worre",
+2
+],
+[
+"hot kinner kriggt",
+1
+],
+[
+"kinner krigge",
+1
+],
+[
+"werd vadder hawwe",
+1
+]
+],
+"hbo:3206": [
+[
+"kind",
+13
+],
+[
+"bu",
+3
+],
+[
+"kinner",
+2
+],
+[
+"junge",
+1
+]
+],
+"hbo:3209": [
+[
+"gebore",
+1
+]
+],
+"hbo:3211": [
+[
+"kumme",
+1
+],
+[
+"noochkumme",
+1
+]
+],
+"hbo:3213": [
+[
+"jammert",
+1
+]
+],
+"hbo:3220": [
+[
+"meer",
+25
+],
+[
+"meere",
+2
+],
+[
+"schilfmeer",
+1
+],
+[
+"zum",
+1
+]
+],
+"hbo:3225": [
+[
+"rechts",
+2
+],
+[
+"rechderhand",
+1
+]
+],
+"hbo:3243": [
+[
+"stillt",
+1
+],
+[
+"geb brust",
+1
+],
+[
+"hot gstillt",
+1
+]
+],
+"hbo:3243a": [
+[
+"aamm",
+2
+]
+],
+"hbo:3245": [
+[
+"grund gelegt hawwe",
+1
+],
+[
+"grund gelegt worre is",
+1
+]
+],
+"hbo:3246": [
+[
+"is ufgebroche",
+1
+]
+],
+"hbo:3254": [
+[
+"will",
+2
+],
+[
+"hawwe",
+2
+],
+[
+"mehr",
+2
+],
+[
+"hot widder",
+1
+],
+[
+"is zurickkumme",
+1
+],
+[
+"soll gewwe",
+1
+],
+[
+"halde",
+1
+],
+[
+"widder",
+1
+]
+],
+"hbo:3256": [
+[
+"hot gschlaache",
+1
+],
+[
+"schlaach",
+1
+]
+],
+"hbo:3259": [
+[
+"hawwe sich versammelt",
+1
+]
+],
+"hbo:3272": [
+[
+"berader",
+1
+]
+],
+"hbo:3282": [
+[
+"weil",
+3
+]
+],
+"hbo:3289": [
+[
+"gsacht",
+1
+],
+[
+"hot berode",
+1
+]
+],
+"hbo:3289a": [
+[
+"berader",
+1
+]
+],
+"hbo:3290": [
+[
+"jakob",
+43
+],
+[
+"zum jakob",
+1
+]
+],
+"hbo:3303": [
+[
+"schäner",
+1
+],
+[
+"gut",
+1
+],
+[
+"schää",
+1
+],
+[
+"schääne",
+1
+]
+],
+"hbo:3309": [
+[
+"jafia",
+1
+]
+],
+"hbo:3312": [
+[
+"jefunne",
+2
+]
+],
+"hbo:3315": [
+[
+"japhet",
+2
+]
+],
+"hbo:3318": [
+[
+"is rauskumme",
+6
+],
+[
+"nausgfiehrt",
+5
+],
+[
+"ausgezooche",
+3
+],
+[
+"solle kumme",
+2
+],
+[
+"kummt",
+2
+],
+[
+"bring raus",
+2
+],
+[
+"rausbring",
+2
+],
+[
+"geh",
+2
+]
+],
+"hbo:3320": [
+[
+"hot hiegstellt",
+1
+],
+[
+"bleibt fescht stehe",
+1
+],
+[
+"hawwe sich hiegstellt",
+1
+]
+],
+"hbo:3322": [
+[
+"hot hiegstellt",
+1
+]
+],
+"hbo:3327": [
+[
+"isaak",
+36
+]
+],
+"hbo:3332": [
+[
+"hot gegosse",
+1
+],
+[
+"schitt",
+1
+]
+],
+"hbo:3335": [
+[
+"hot geformt",
+1
+],
+[
+"geformt hot",
+1
+]
+],
+"hbo:3336": [
+[
+"vorghabt",
+1
+],
+[
+"vorhot",
+1
+]
+],
+"hbo:3351": [
+[
+"lebt",
+1
+],
+[
+"was gelebt",
+1
+]
+],
+"hbo:3364": [
+[
+"is ufgewacht",
+1
+],
+[
+"ufwache",
+1
+]
+],
+"hbo:3372": [
+[
+"hab angscht",
+5
+],
+[
+"gfercht",
+2
+],
+[
+"hawwe angscht kriggt",
+2
+],
+[
+"angscht hawwe",
+2
+],
+[
+"angscht ghabt",
+2
+],
+[
+"hab angscht kriggt",
+1
+],
+[
+"hot angscht kriggt",
+1
+],
+[
+"hot gfercht",
+1
+]
+],
+"hbo:3373": [
+[
+"angscht",
+2
+],
+[
+"ferchtscht",
+1
+]
+],
+"hbo:3379": [
+[
+"jerobeam",
+4
+]
+],
+"hbo:3381": [
+[
+"runnerkumme",
+3
+],
+[
+"is runnerkumme",
+2
+],
+[
+"sin nunnergange",
+2
+],
+[
+"gehe nunner",
+1
+],
+[
+"nunner bringe",
+1
+],
+[
+"geh nunner",
+1
+],
+[
+"nunnergebrocht worre",
+1
+],
+[
+"nunnergebrocht hawwe",
+1
+]
+],
+"hbo:3383": [
+[
+"jordan",
+10
+]
+],
+"hbo:3384": [
+[
+"bogeschitze",
+1
+]
+],
+"hbo:3389": [
+[
+"jerusalem",
+15
+]
+],
+"hbo:3390": [
+[
+"jerusalem",
+1
+]
+],
+"hbo:3391": [
+[
+"monat",
+1
+]
+],
+"hbo:3394": [
+[
+"mond",
+3
+]
+],
+"hbo:3405": [
+[
+"jericho",
+7
+]
+],
+"hbo:3407": [
+[
+"zelt",
+1
+]
+],
+"hbo:3409": [
+[
+"hüft",
+1
+]
+],
+"hbo:3412": [
+[
+"jarmut",
+2
+]
+],
+"hbo:3414a": [
+[
+"jeremia",
+4
+]
+],
+"hbo:3418": [
+[
+"grienes",
+1
+]
+],
+"hbo:3423": [
+[
+"erb",
+3
+],
+[
+"in bsitz nemme",
+3
+],
+[
+"erwe",
+1
+],
+[
+"werre in bsitz nemme",
+1
+],
+[
+"nemme in bsitz",
+1
+],
+[
+"vertreib",
+1
+],
+[
+"hawwe in bsitz genumme",
+1
+],
+[
+"vertriwwe",
+1
+]
+],
+"hbo:3426": [
+[
+"hab",
+2
+],
+[
+"sin",
+1
+]
+],
+"hbo:3427": [
+[
+"wohne",
+7
+],
+[
+"ghockt",
+3
+],
+[
+"hot gewohnt",
+3
+],
+[
+"hot aagsiedelt",
+3
+],
+[
+"gewohnt",
+3
+],
+[
+"wohnt",
+3
+],
+[
+"wohn",
+2
+],
+[
+"bleib",
+2
+]
+],
+"hbo:3444": [
+[
+"rettung",
+2
+]
+],
+"hbo:3448": [
+[
+"isai",
+2
+]
+],
+"hbo:3458": [
+[
+"ismael",
+6
+]
+],
+"hbo:3459": [
+[
+"ismaeliter",
+4
+]
+],
+"hbo:3462": [
+[
+"gschlofe",
+1
+]
+],
+"hbo:3463": [
+[
+"schläft",
+1
+]
+],
+"hbo:3467": [
+[
+"hot gerett",
+3
+],
+[
+"rette",
+2
+],
+[
+"rett",
+1
+],
+[
+"hawwe gerett",
+1
+],
+[
+"hoscht gerett",
+1
+]
+],
+"hbo:3477": [
+[
+"recht",
+1
+]
+],
+"hbo:3477a": [
+[
+"jaschar",
+1
+]
+],
+"hbo:3478": [
+[
+"israel",
+170
+],
+[
+"israeliter",
+3
+],
+[
+"buwe israel",
+1
+]
+],
+"hbo:3498": [
+[
+"iwwerich gelosse",
+1
+],
+[
+"is iwwerich gebliwwe",
+1
+],
+[
+"losst iwwerich",
+1
+],
+[
+"iwwerich bleibt",
+1
+],
+[
+"bin iwwrich",
+1
+]
+],
+"hbo:3499": [
+[
+"rescht",
+2
+],
+[
+"annere",
+1
+]
+],
+"hbo:3503": [
+[
+"jethro",
+1
+]
+],
+"hbo:3509a": [
+[
+"wie",
+44
+],
+[
+"so",
+15
+],
+[
+"so wie",
+9
+],
+[
+"genau",
+8
+],
+[
+"erscht",
+2
+],
+[
+"wann",
+2
+],
+[
+"um",
+2
+],
+[
+"ungfähr",
+2
+]
+],
+"hbo:3509b": [
+[
+"der",
+94
+],
+[
+"doi",
+78
+],
+[
+"doin",
+55
+],
+[
+"dich",
+46
+],
+[
+"doim",
+35
+],
+[
+"doine",
+24
+],
+[
+"du",
+18
+],
+[
+"dir",
+15
+]
+],
+"hbo:3509c": [
+[
+"der",
+5
+],
+[
+"doi",
+3
+],
+[
+"doiner",
+3
+],
+[
+"du",
+2
+],
+[
+"doim",
+2
+],
+[
+"dich",
+2
+],
+[
+"dir",
+1
+],
+[
+"doin",
+1
+]
+],
+"hbo:3509d": [
+[
+"nämlich",
+1
+]
+],
+"hbo:3509e": [
+[
+"doim",
+1
+],
+[
+"doiner",
+1
+]
+],
+"hbo:3513": [
+[
+"soll schwerer mache",
+1
+],
+[
+"is verstockt gebliwwe",
+1
+],
+[
+"in ehre halde",
+1
+],
+[
+"is ganz schwer worre",
+1
+],
+[
+"hot schwer gemacht",
+1
+],
+[
+"macht herrlich",
+1
+]
+],
+"hbo:3515": [
+[
+"schwer",
+3
+],
+[
+"dicke",
+2
+],
+[
+"schweri",
+1
+],
+[
+"viel",
+1
+]
+],
+"hbo:3517": [
+[
+"mieh",
+1
+]
+],
+"hbo:3519": [
+[
+"herrlichkeit",
+5
+]
+],
+"hbo:3532": [
+[
+"schoof",
+1
+],
+[
+"lämmer",
+1
+]
+],
+"hbo:3533": [
+[
+"macht unnerdan",
+1
+]
+],
+"hbo:3536": [
+[
+"ofe",
+2
+]
+],
+"hbo:3537": [
+[
+"krüg",
+5
+],
+[
+"krug",
+4
+]
+],
+"hbo:3541": [
+[
+"so",
+12
+],
+[
+"seit",
+2
+],
+[
+"so viel",
+1
+],
+[
+"dort",
+1
+],
+[
+"des",
+1
+]
+],
+"hbo:3543": [
+[
+"schwach worre",
+1
+]
+],
+"hbo:3548": [
+[
+"prieschder",
+13
+]
+],
+"hbo:3556": [
+[
+"stern",
+4
+]
+],
+"hbo:3557": [
+[
+"versorgt",
+1
+]
+],
+"hbo:3559": [
+[
+"fescht",
+2
+],
+[
+"bschlosse",
+1
+],
+[
+"herrichde",
+1
+],
+[
+"mach fescht",
+1
+],
+[
+"fescht mache",
+1
+],
+[
+"hot vorgenumme",
+1
+],
+[
+"ufzurichde",
+1
+]
+],
+"hbo:3566": [
+[
+"kyrus",
+4
+]
+],
+"hbo:3575a": [
+[
+"kuta",
+1
+]
+],
+"hbo:3581": [
+[
+"kraft",
+1
+]
+],
+"hbo:3588": [
+[
+"nämlich",
+59
+],
+[
+"dass",
+38
+],
+[
+"weil",
+31
+],
+[
+"wann",
+7
+],
+[
+"awwer",
+5
+],
+[
+"jo",
+5
+],
+[
+"wie",
+4
+],
+[
+"dann",
+4
+]
+],
+"hbo:3591": [
+[
+"spieß",
+1
+]
+],
+"hbo:3595": [
+[
+"becke",
+1
+]
+],
+"hbo:3602": [
+[
+"so",
+1
+]
+],
+"hbo:3605": [
+[
+"ganze",
+72
+],
+[
+"all",
+65
+],
+[
+"ganz",
+52
+],
+[
+"alle",
+49
+],
+[
+"alles",
+48
+],
+[
+"allem",
+9
+],
+[
+"iwwerall",
+3
+],
+[
+"jeder",
+3
+]
+],
+"hbo:3612": [
+[
+"kaleb",
+3
+]
+],
+"hbo:3615": [
+[
+"ferdich",
+2
+],
+[
+"sin ferdich worre",
+1
+],
+[
+"war ferdich",
+1
+],
+[
+"ferdich mache",
+1
+],
+[
+"alle war",
+1
+],
+[
+"werd ufzehre",
+1
+],
+[
+"sin end gange",
+1
+],
+[
+"hot ferdich gemacht",
+1
+]
+],
+"hbo:3617": [
+[
+"ganz gar",
+1
+]
+],
+"hbo:3627": [
+[
+"sache",
+3
+],
+[
+"gerät",
+2
+],
+[
+"waffedräächer",
+2
+],
+[
+"waffe",
+1
+],
+[
+"säck",
+1
+],
+[
+"gescherr",
+1
+],
+[
+"dasch",
+1
+]
+],
+"hbo:3641b": [
+[
+"eich",
+70
+],
+[
+"eier",
+33
+],
+[
+"eiern",
+5
+],
+[
+"ihr",
+3
+],
+[
+"eierm",
+2
+]
+],
+"hbo:3644": [
+[
+"wie",
+6
+]
+],
+"hbo:3651": [
+[
+"so",
+21
+],
+[
+"denooch",
+2
+],
+[
+"deswege",
+1
+],
+[
+"dann",
+1
+],
+[
+"des",
+1
+],
+[
+"so viel",
+1
+],
+[
+"mehr",
+1
+],
+[
+"s so",
+1
+]
+],
+"hbo:3651a": [
+[
+"ehrliche",
+1
+],
+[
+"ehrlich",
+1
+]
+],
+"hbo:3653": [
+[
+"gstell",
+1
+]
+],
+"hbo:3653a": [
+[
+"amt",
+1
+]
+],
+"hbo:3654": [
+[
+"micke",
+2
+]
+],
+"hbo:3654b": [
+[
+"micke",
+1
+]
+],
+"hbo:3667": [
+[
+"kanaan",
+12
+]
+],
+"hbo:3669": [
+[
+"kanaaniter",
+5
+]
+],
+"hbo:3671": [
+[
+"fliggel",
+1
+]
+],
+"hbo:3678": [
+[
+"thron",
+7
+]
+],
+"hbo:3680": [
+[
+"hawwe zugedeckt",
+2
+],
+[
+"hot zugedeckt",
+2
+],
+[
+"zugedeckt",
+1
+],
+[
+"zudecke",
+1
+]
+],
+"hbo:3699": [
+[
+"ufdeile",
+1
+]
+],
+"hbo:3701": [
+[
+"geld",
+6
+],
+[
+"silwerne",
+2
+],
+[
+"silwer",
+2
+],
+[
+"silwerstick",
+1
+]
+],
+"hbo:3707": [
+[
+"hawwe wiedich gemacht",
+1
+],
+[
+"wiedich mache",
+1
+]
+],
+"hbo:3709": [
+[
+"fieß",
+1
+],
+[
+"hand",
+1
+],
+[
+"handvoll",
+1
+]
+],
+"hbo:3713a": [
+[
+"reif",
+1
+]
+],
+"hbo:3716": [
+[
+"kefira",
+1
+]
+],
+"hbo:3722": [
+[
+"schmier aa",
+1
+]
+],
+"hbo:3724a": [
+[
+"pech",
+1
+]
+],
+"hbo:3727": [
+[
+"gnadedeckel",
+1
+]
+],
+"hbo:3742": [
+[
+"cherubim",
+1
+]
+],
+"hbo:3760a": [
+[
+"karmel",
+1
+]
+],
+"hbo:3767": [
+[
+"bää",
+1
+]
+],
+"hbo:3772": [
+[
+"hot gschlosse",
+4
+],
+[
+"gschlosse",
+2
+],
+[
+"schließ",
+2
+],
+[
+"schließt",
+2
+],
+[
+"soll ausgerott werre",
+1
+],
+[
+"sollscht schließe",
+1
+],
+[
+"abgerisse",
+1
+],
+[
+"an fehle",
+1
+]
+],
+"hbo:3778": [
+[
+"chaldäer",
+1
+]
+],
+"hbo:3789": [
+[
+"gschriwwe",
+4
+],
+[
+"schreib",
+2
+],
+[
+"hot gschriwwe",
+1
+]
+],
+"hbo:3794": [
+[
+"kittim",
+1
+]
+],
+"hbo:3801": [
+[
+"gwand",
+8
+],
+[
+"kleeder",
+1
+]
+],
+"hbo:3807a": [
+[
+"vor",
+67
+],
+[
+"fer",
+65
+],
+[
+"em",
+59
+],
+[
+"zu",
+50
+],
+[
+"mit",
+21
+],
+[
+"der",
+20
+],
+[
+"vum",
+17
+],
+[
+"zum",
+17
+]
+],
+"hbo:3807b": [
+[
+"nämlich",
+1
+],
+[
+"fer",
+1
+],
+[
+"in",
+1
+]
+],
+"hbo:3807z": [
+[
+"se",
+1
+]
+],
+"hbo:3808": [
+[
+"net",
+116
+],
+[
+"kää",
+27
+],
+[
+"nix",
+10
+],
+[
+"nie",
+9
+],
+[
+"käner",
+6
+],
+[
+"mehr",
+2
+],
+[
+"noch nie",
+2
+],
+[
+"nimmer",
+2
+]
+],
+"hbo:3812": [
+[
+"lea",
+1
+]
+],
+"hbo:3816": [
+[
+"volksstämm",
+1
+],
+[
+"äns",
+1
+],
+[
+"anner",
+1
+],
+[
+"velger",
+1
+]
+],
+"hbo:3820": [
+[
+"herz",
+12
+],
+[
+"sich",
+2
+],
+[
+"handwerker",
+1
+]
+],
+"hbo:3824": [
+[
+"herz",
+10
+],
+[
+"iwwerlegt",
+1
+],
+[
+"herze",
+1
+]
+],
+"hbo:3827": [
+[
+"feierflamm",
+1
+]
+],
+"hbo:3837": [
+[
+"laban",
+4
+]
+],
+"hbo:3843": [
+[
+"ziegel",
+1
+]
+],
+"hbo:3847": [
+[
+"hot aagezooche",
+3
+],
+[
+"hot gelegt",
+1
+],
+[
+"in prieschderkleeder",
+1
+]
+],
+"hbo:3858": [
+[
+"flammendes",
+1
+]
+],
+"hbo:3863": [
+[
+"wär",
+2
+],
+[
+"wann bloß",
+1
+]
+],
+"hbo:3865": [
+[
+"lud",
+1
+]
+],
+"hbo:3871": [
+[
+"dafle",
+8
+]
+],
+"hbo:3876": [
+[
+"lot",
+2
+]
+],
+"hbo:3878": [
+[
+"levi",
+2
+]
+],
+"hbo:3881": [
+[
+"levit",
+1
+],
+[
+"levide",
+1
+]
+],
+"hbo:3885": [
+[
+"hot gemurrt",
+3
+],
+[
+"murrt",
+2
+],
+[
+"hawwe gemurrt",
+1
+],
+[
+"gemurrt",
+1
+]
+],
+"hbo:3885a": [
+[
+"hot ganz nacht",
+1
+]
+],
+"hbo:3887c": [
+[
+"dolmetscher",
+1
+]
+],
+"hbo:3897": [
+[
+"hot ufgeleckt",
+1
+]
+],
+"hbo:3898": [
+[
+"kämpfe",
+4
+],
+[
+"kämpft",
+4
+],
+[
+"hot kämpft",
+1
+]
+],
+"hbo:3899": [
+[
+"brot",
+12
+],
+[
+"ebbes",
+1
+],
+[
+"esse",
+1
+],
+[
+"schaubrote",
+1
+],
+[
+"fresse uf brot",
+1
+],
+[
+"gerschtebrot",
+1
+],
+[
+"nix",
+1
+]
+],
+"hbo:3905": [
+[
+"unnerdrigge",
+1
+],
+[
+"unnerdrickt",
+1
+]
+],
+"hbo:3906": [
+[
+"arg",
+1
+]
+],
+"hbo:3910": [
+[
+"myrrhe",
+2
+]
+],
+"hbo:3915": [
+[
+"nacht",
+22
+],
+[
+"nächt",
+2
+],
+[
+"heit nacht",
+1
+]
+],
+"hbo:3920": [
+[
+"hot oignumme",
+2
+],
+[
+"hawwe oignumme",
+1
+]
+],
+"hbo:3923": [
+[
+"lachisch",
+2
+]
+],
+"hbo:3925": [
+[
+"lehre",
+1
+],
+[
+"werd lehre",
+1
+]
+],
+"hbo:3931": [
+[
+"sich lusdich gemacht",
+1
+]
+],
+"hbo:3938": [
+[
+"loss esse",
+1
+]
+],
+"hbo:3940": [
+[
+"fackle",
+2
+]
+],
+"hbo:3947": [
+[
+"hot genumme",
+24
+],
+[
+"hawwe genumme",
+8
+],
+[
+"nemm",
+5
+],
+[
+"genumme worre",
+3
+],
+[
+"genumme",
+3
+],
+[
+"nemm aa",
+3
+],
+[
+"soll nemme",
+3
+],
+[
+"nemmt",
+2
+]
+],
+"hbo:3950": [
+[
+"sammle",
+2
+],
+[
+"sammelt",
+1
+],
+[
+"hawwe gsammelt",
+1
+]
+],
+"hbo:3952": [
+[
+"gschleckt",
+1
+]
+],
+"hbo:3956": [
+[
+"zung",
+1
+]
+],
+"hbo:3963a": [
+[
+"ene",
+96
+],
+[
+"se",
+86
+],
+[
+"ihr",
+45
+],
+[
+"ihre",
+21
+],
+[
+"ihrm",
+9
+],
+[
+"ihrn",
+6
+],
+[
+"sich",
+5
+],
+[
+"zwee",
+4
+]
+],
+"hbo:3966": [
+[
+"arg",
+11
+],
+[
+"ganz arg",
+8
+],
+[
+"ganz",
+4
+],
+[
+"viel",
+1
+],
+[
+"lauder",
+1
+],
+[
+"kraft",
+1
+],
+[
+"weit weg",
+1
+],
+[
+"ganz großer",
+1
+]
+],
+"hbo:3967": [
+[
+"dreihunnert",
+4
+],
+[
+"hunnert",
+2
+],
+[
+"vierhunnert",
+2
+],
+[
+"vierhunnertdreißich",
+2
+],
+[
+"hunnertfuffzich",
+1
+],
+[
+"sechshunnertunäände",
+1
+],
+[
+"hunnertfimfunsiwwzich",
+1
+],
+[
+"hunnertunzeh",
+1
+]
+],
+"hbo:3972": [
+[
+"nix",
+2
+]
+],
+"hbo:3974": [
+[
+"licht",
+4
+],
+[
+"lichder",
+3
+]
+],
+"hbo:3978": [
+[
+"esse",
+2
+],
+[
+"was",
+1
+]
+],
+"hbo:3979": [
+[
+"messer",
+2
+]
+],
+"hbo:3985": [
+[
+"hot net losse",
+1
+],
+[
+"hot net gewollt",
+1
+]
+],
+"hbo:3986": [
+[
+"weigerscht",
+1
+]
+],
+"hbo:3988": [
+[
+"hawwe abgelehnt",
+2
+],
+[
+"abgelehnt",
+1
+]
+],
+"hbo:3999": [
+[
+"sintflut",
+6
+]
+],
+"hbo:4013": [
+[
+"mauere",
+1
+]
+],
+"hbo:4024": [
+[
+"migdol",
+1
+]
+],
+"hbo:4026": [
+[
+"turm",
+2
+]
+],
+"hbo:4033": [
+[
+"fremder wohne",
+1
+]
+],
+"hbo:4042": [
+[
+"gewwe hot",
+1
+]
+],
+"hbo:4043": [
+[
+"schild",
+1
+]
+],
+"hbo:4057": [
+[
+"wiescht",
+31
+]
+],
+"hbo:4060": [
+[
+"riesiche",
+1
+]
+],
+"hbo:4069": [
+[
+"warum",
+2
+]
+],
+"hbo:4074": [
+[
+"meder",
+1
+]
+],
+"hbo:4080": [
+[
+"midian",
+7
+],
+[
+"midianiter",
+4
+]
+],
+"hbo:4084": [
+[
+"midianitische",
+1
+]
+],
+"hbo:4100": [
+[
+"was",
+25
+],
+[
+"warum",
+6
+],
+[
+"wie",
+4
+],
+[
+"nix",
+1
+]
+],
+"hbo:4116": [
+[
+"schnell",
+2
+],
+[
+"werd glei",
+1
+]
+],
+"hbo:4118": [
+[
+"schnell",
+1
+],
+[
+"ganz glei",
+1
+]
+],
+"hbo:4120": [
+[
+"schnell",
+1
+]
+],
+"hbo:4124": [
+[
+"moab",
+4
+],
+[
+"moabiter",
+1
+]
+],
+"hbo:4127": [
+[
+"vergehe",
+1
+]
+],
+"hbo:4135": [
+[
+"sin bschnidde worre",
+2
+],
+[
+"soll bschnidde werre",
+1
+],
+[
+"bschnidde",
+1
+],
+[
+"hot bschnidde",
+1
+]
+],
+"hbo:4136": [
+[
+"gegeniwwer",
+1
+]
+],
+"hbo:4138": [
+[
+"verwandte",
+2
+]
+],
+"hbo:4148": [
+[
+"strof",
+1
+]
+],
+"hbo:4150": [
+[
+"begegnung",
+3
+],
+[
+"zeit",
+2
+],
+[
+"zeide",
+1
+]
+],
+"hbo:4155": [
+[
+"dunkel",
+1
+]
+],
+"hbo:4159": [
+[
+"wunner",
+3
+]
+],
+"hbo:4164": [
+[
+"not",
+1
+]
+],
+"hbo:4170": [
+[
+"fall",
+1
+]
+],
+"hbo:4172": [
+[
+"ferchderliche tade",
+1
+]
+],
+"hbo:4174": [
+[
+"weg runner",
+1
+]
+],
+"hbo:4175": [
+[
+"bogeschitze",
+1
+]
+],
+"hbo:4176": [
+[
+"more",
+1
+]
+],
+"hbo:4179": [
+[
+"morija",
+1
+]
+],
+"hbo:4185": [
+[
+"weggange",
+1
+],
+[
+"sin weggange",
+1
+]
+],
+"hbo:4186": [
+[
+"haiser",
+1
+],
+[
+"zeit",
+1
+]
+],
+"hbo:4191": [
+[
+"is gstorwe",
+12
+],
+[
+"sterwe",
+9
+],
+[
+"dot",
+4
+],
+[
+"gstorwe",
+4
+],
+[
+"sterb",
+3
+],
+[
+"bstimmt sterwe",
+2
+],
+[
+"sterwe losse",
+2
+],
+[
+"sin gstorwe",
+2
+]
+],
+"hbo:4194": [
+[
+"dod",
+2
+],
+[
+"stirbt",
+1
+],
+[
+"sterb",
+1
+],
+[
+"gstorwe",
+1
+]
+],
+"hbo:4196": [
+[
+"aldar",
+16
+],
+[
+"weihrauchaldar",
+1
+],
+[
+"brandopferaldar",
+1
+],
+[
+"uf",
+1
+]
+],
+"hbo:4201": [
+[
+"doorpfoschde",
+1
+]
+],
+"hbo:4229": [
+[
+"will wegdilge",
+2
+],
+[
+"streich aus",
+2
+],
+[
+"is weggedilgt worre",
+1
+],
+[
+"sin weggedilgt worre",
+1
+]
+],
+"hbo:4236": [
+[
+"erscheinung",
+1
+]
+],
+"hbo:4241": [
+[
+"lewe rette",
+1
+],
+[
+"lewe",
+1
+]
+],
+"hbo:4246": [
+[
+"danze",
+2
+],
+[
+"gedanzt",
+1
+]
+],
+"hbo:4264": [
+[
+"lager",
+19
+],
+[
+"kriegsvolk",
+2
+],
+[
+"haufe",
+1
+],
+[
+"leit",
+1
+]
+],
+"hbo:4266": [
+[
+"mahanajim",
+1
+]
+],
+"hbo:4279": [
+[
+"morge",
+2
+]
+],
+"hbo:4283": [
+[
+"nägschde daach",
+2
+],
+[
+"nägschde morge",
+1
+]
+],
+"hbo:4284": [
+[
+"gedenkt",
+1
+]
+],
+"hbo:4294": [
+[
+"stecke",
+11
+],
+[
+"stamm",
+1
+]
+],
+"hbo:4296": [
+[
+"bett",
+1
+]
+],
+"hbo:4303": [
+[
+"gudes esse",
+1
+]
+],
+"hbo:4305": [
+[
+"reeche hot falle losse",
+1
+],
+[
+"reeche falle",
+1
+],
+[
+"hot reeche losse",
+1
+],
+[
+"loss reeche",
+1
+]
+],
+"hbo:4306": [
+[
+"reeche",
+2
+]
+],
+"hbo:4307": [
+[
+"wach",
+1
+]
+],
+"hbo:4310": [
+[
+"wer",
+8
+],
+[
+"wär",
+1
+],
+[
+"wem",
+1
+],
+[
+"was",
+1
+]
+],
+"hbo:4315": [
+[
+"beschde",
+1
+]
+],
+"hbo:4325": [
+[
+"wasser",
+57
+],
+[
+"wasserquell",
+1
+],
+[
+"wasserdoor",
+1
+]
+],
+"hbo:4327": [
+[
+"art",
+10
+]
+],
+"hbo:4341": [
+[
+"leide",
+1
+],
+[
+"schmerze",
+1
+]
+],
+"hbo:4345": [
+[
+"gitter",
+1
+]
+],
+"hbo:4347": [
+[
+"gschlaache",
+1
+]
+],
+"hbo:4372": [
+[
+"dach",
+1
+],
+[
+"decke",
+1
+]
+],
+"hbo:4373": [
+[
+"zahl",
+1
+]
+],
+"hbo:4376": [
+[
+"hot verkaaft",
+2
+],
+[
+"verkaaft",
+2
+],
+[
+"verkaaf",
+1
+],
+[
+"verkaafe",
+1
+],
+[
+"hawwe verkaaft",
+1
+]
+],
+"hbo:4385": [
+[
+"ufschreiwe",
+1
+]
+],
+"hbo:4390": [
+[
+"fillt",
+4
+],
+[
+"mach voll",
+2
+],
+[
+"voll is",
+1
+],
+[
+"hot gfillt",
+1
+],
+[
+"kumme war",
+1
+],
+[
+"mach ferdich",
+1
+],
+[
+"ferdich gemacht",
+1
+],
+[
+"voll war",
+1
+]
+],
+"hbo:4392": [
+[
+"volle",
+1
+],
+[
+"voll",
+1
+]
+],
+"hbo:4393": [
+[
+"voll",
+1
+],
+[
+"handvoll",
+1
+]
+],
+"hbo:4397": [
+[
+"engel",
+9
+],
+[
+"bote",
+7
+],
+[
+"de engel",
+1
+]
+],
+"hbo:4399": [
+[
+"ärwet",
+7
+]
+],
+"hbo:4410": [
+[
+"känichreich",
+2
+]
+],
+"hbo:4411": [
+[
+"nachtlager",
+1
+]
+],
+"hbo:4417": [
+[
+"salzmeer",
+1
+]
+],
+"hbo:4421": [
+[
+"krieg",
+2
+],
+[
+"kämpfe",
+2
+],
+[
+"kriegslärm",
+1
+],
+[
+"kriegsvolk",
+1
+],
+[
+"kampf",
+1
+]
+],
+"hbo:4422": [
+[
+"entkumme",
+1
+]
+],
+"hbo:4427": [
+[
+"war känich",
+2
+],
+[
+"werklich känich",
+1
+],
+[
+"känich bin",
+1
+],
+[
+"herrsche",
+1
+],
+[
+"känich is",
+1
+],
+[
+"hawwe känich gemacht",
+1
+],
+[
+"is känich worre",
+1
+],
+[
+"is känich gewese",
+1
+]
+],
+"hbo:4428": [
+[
+"känich",
+69
+]
+],
+"hbo:4430": [
+[
+"känich",
+1
+]
+],
+"hbo:4435": [
+[
+"milka",
+1
+]
+],
+"hbo:4438": [
+[
+"känichreich",
+1
+]
+],
+"hbo:4441a": [
+[
+"malkija",
+1
+]
+],
+"hbo:4442": [
+[
+"melchisedek",
+1
+]
+],
+"hbo:4444": [
+[
+"malkischua",
+1
+]
+],
+"hbo:4467": [
+[
+"känichreich",
+7
+],
+[
+"känichreiche",
+2
+]
+],
+"hbo:4475": [
+[
+"herrscht",
+2
+]
+],
+"hbo:4478a": [
+[
+"was",
+1
+]
+],
+"hbo:4480": [
+[
+"vun",
+94
+],
+[
+"aus",
+85
+],
+[
+"vum",
+31
+],
+[
+"vor",
+19
+],
+[
+"wie",
+12
+],
+[
+"wege",
+9
+],
+[
+"devun",
+6
+],
+[
+"nooch",
+6
+]
+],
+"hbo:4481": [
+[
+"vum",
+1
+]
+],
+"hbo:4494": [
+[
+"platz",
+1
+]
+],
+"hbo:4496": [
+[
+"ruhplatz",
+1
+]
+],
+"hbo:4501": [
+[
+"leichder",
+1
+]
+],
+"hbo:4503": [
+[
+"gschenk",
+4
+],
+[
+"owendopfer",
+2
+]
+],
+"hbo:4513": [
+[
+"versaacht hot",
+1
+]
+],
+"hbo:4519": [
+[
+"manasse",
+2
+]
+],
+"hbo:4522": [
+[
+"fronärwet",
+2
+]
+],
+"hbo:4539": [
+[
+"zudeckt",
+1
+],
+[
+"vorhang",
+1
+]
+],
+"hbo:4541": [
+[
+"gegossenes",
+2
+]
+],
+"hbo:4543": [
+[
+"vorrotsstädt",
+1
+]
+],
+"hbo:4550": [
+[
+"lagerplatz",
+2
+]
+],
+"hbo:4554": [
+[
+"fudder",
+1
+]
+],
+"hbo:4557": [
+[
+"zähle",
+2
+],
+[
+"kopp",
+1
+],
+[
+"zahl",
+1
+]
+],
+"hbo:4564": [
+[
+"versteckt",
+1
+]
+],
+"hbo:4578": [
+[
+"leib",
+1
+],
+[
+"in",
+1
+],
+[
+"der",
+1
+]
+],
+"hbo:4580": [
+[
+"brot",
+1
+]
+],
+"hbo:4583": [
+[
+"wohnung",
+1
+]
+],
+"hbo:4591": [
+[
+"klää",
+1
+],
+[
+"wenicher",
+1
+]
+],
+"hbo:4592": [
+[
+"bissel",
+4
+],
+[
+"paar",
+1
+]
+],
+"hbo:4601": [
+[
+"maacha",
+1
+]
+],
+"hbo:4605": [
+[
+"owwe",
+3
+],
+[
+"dach",
+1
+],
+[
+"hoch",
+1
+],
+[
+"driwwer",
+1
+],
+[
+"aa",
+1
+]
+],
+"hbo:4608": [
+[
+"nuf",
+1
+]
+],
+"hbo:4611": [
+[
+"sache",
+1
+]
+],
+"hbo:4616": [
+[
+"wege",
+3
+]
+],
+"hbo:4634": [
+[
+"scharre",
+1
+],
+[
+"kampfplatz",
+1
+]
+],
+"hbo:4639": [
+[
+"ärwet",
+1
+],
+[
+"werk",
+1
+],
+[
+"gemacht",
+1
+]
+],
+"hbo:4643": [
+[
+"zehnde",
+1
+]
+],
+"hbo:4656": [
+[
+"gräuelbild",
+1
+],
+[
+"bild",
+1
+]
+],
+"hbo:4672": [
+[
+"hot gfunne",
+4
+],
+[
+"hawwe gfunne",
+2
+],
+[
+"gfunne",
+2
+],
+[
+"gfunne hab",
+1
+],
+[
+"kumme",
+1
+],
+[
+"hoscht gfunne",
+1
+],
+[
+"finn",
+1
+],
+[
+"hawwe erwischt",
+1
+]
+],
+"hbo:4680": [
+[
+"hot rausgedrickt",
+1
+]
+],
+"hbo:4682": [
+[
+"ungsäuertem brot",
+1
+]
+],
+"hbo:4687": [
+[
+"gebode",
+7
+],
+[
+"gebot",
+1
+]
+],
+"hbo:4696": [
+[
+"stern",
+2
+]
+],
+"hbo:4700": [
+[
+"zimbele",
+1
+]
+],
+"hbo:4713": [
+[
+"ägyptische",
+3
+],
+[
+"ägyptischer",
+2
+],
+[
+"ägypder",
+2
+],
+[
+"ägypderin",
+1
+]
+],
+"hbo:4714": [
+[
+"ägypte",
+95
+],
+[
+"ägypder",
+27
+],
+[
+"die ägypder",
+1
+],
+[
+"noch ägypte",
+1
+]
+],
+"hbo:4719": [
+[
+"makkeda",
+1
+]
+],
+"hbo:4720": [
+[
+"heilichtum",
+1
+]
+],
+"hbo:4723a": [
+[
+"zammekumme",
+1
+]
+],
+"hbo:4725": [
+[
+"ort",
+9
+],
+[
+"stell",
+1
+],
+[
+"an",
+1
+],
+[
+"hääm",
+1
+],
+[
+"egal",
+1
+]
+],
+"hbo:4731": [
+[
+"stecke",
+1
+]
+],
+"hbo:4735": [
+[
+"vieh",
+7
+]
+],
+"hbo:4736": [
+[
+"gekaaft",
+1
+]
+],
+"hbo:4751": [
+[
+"bitterlich",
+1
+]
+],
+"hbo:4758": [
+[
+"aazugugge",
+1
+],
+[
+"ausgsehe",
+1
+],
+[
+"erscheinung",
+1
+]
+],
+"hbo:4766": [
+[
+"greßer",
+1
+]
+],
+"hbo:4775": [
+[
+"sollt ufleene",
+1
+],
+[
+"hot sich ufgeleent",
+1
+]
+],
+"hbo:4784": [
+[
+"habt gege ufgeleent",
+1
+]
+],
+"hbo:4792": [
+[
+"merom",
+1
+]
+],
+"hbo:4808": [
+[
+"gstreit",
+1
+]
+],
+"hbo:4809": [
+[
+"meriba",
+1
+]
+],
+"hbo:4813": [
+[
+"mirjam",
+2
+]
+],
+"hbo:4818": [
+[
+"waache",
+5
+]
+],
+"hbo:4820": [
+[
+"lischt",
+1
+],
+[
+"falsches wort",
+1
+]
+],
+"hbo:4832": [
+[
+"helfe",
+1
+]
+],
+"hbo:4843": [
+[
+"hawwe sauer gemacht",
+1
+]
+],
+"hbo:4844": [
+[
+"bitterkreider",
+1
+]
+],
+"hbo:4853a": [
+[
+"spruch",
+1
+]
+],
+"hbo:4863": [
+[
+"teigschissle",
+1
+]
+],
+"hbo:4871": [
+[
+"rausgezooche",
+1
+]
+],
+"hbo:4872": [
+[
+"mose",
+113
+],
+[
+"mose mose",
+1
+]
+],
+"hbo:4886": [
+[
+"gsalbt",
+2
+],
+[
+"salb",
+1
+],
+[
+"hot gsalbt",
+1
+],
+[
+"hawwe gsalbt",
+1
+]
+],
+"hbo:4888": [
+[
+"salbeel",
+1
+]
+],
+"hbo:4889": [
+[
+"vernichde",
+1
+]
+],
+"hbo:4900": [
+[
+"hawwe rufgezooche",
+1
+]
+],
+"hbo:4904": [
+[
+"schlofkammer",
+1
+],
+[
+"bett",
+1
+]
+],
+"hbo:4908": [
+[
+"wohnung",
+5
+]
+],
+"hbo:4910": [
+[
+"herrsche",
+4
+],
+[
+"werd herrsche",
+1
+],
+[
+"gstanne",
+1
+],
+[
+"werklich herrsche",
+1
+],
+[
+"herrscher",
+1
+],
+[
+"herrsch",
+1
+]
+],
+"hbo:4924b": [
+[
+"fett",
+1
+]
+],
+"hbo:4929": [
+[
+"gfängnis",
+3
+]
+],
+"hbo:4931": [
+[
+"ufhewe",
+1
+],
+[
+"ufgetraache",
+1
+]
+],
+"hbo:4932": [
+[
+"doppelt",
+2
+],
+[
+"zwedde",
+1
+]
+],
+"hbo:4940": [
+[
+"familie",
+2
+],
+[
+"art",
+1
+]
+],
+"hbo:4941": [
+[
+"ordnunge",
+4
+],
+[
+"recht",
+2
+],
+[
+"art",
+1
+],
+[
+"was mache",
+1
+],
+[
+"gebrauch",
+1
+]
+],
+"hbo:4943": [
+[
+"erb",
+1
+]
+],
+"hbo:4945": [
+[
+"owwermundschenk",
+1
+]
+],
+"hbo:4947": [
+[
+"doorbalke",
+1
+]
+],
+"hbo:4948": [
+[
+"gewoge",
+1
+]
+],
+"hbo:4951": [
+[
+"herrschaft",
+2
+]
+],
+"hbo:4959": [
+[
+"hot abgetascht",
+1
+],
+[
+"aalange",
+1
+]
+],
+"hbo:4960": [
+[
+"fescht",
+1
+]
+],
+"hbo:4970": [
+[
+"wie lang",
+1
+],
+[
+"lang",
+1
+]
+],
+"hbo:4975": [
+[
+"hüft",
+1
+],
+[
+"gerdel",
+1
+]
+],
+"hbo:4993b": [
+[
+"lang",
+2
+],
+[
+"sterwe",
+1
+],
+[
+"werd sterwe",
+1
+],
+[
+"känne",
+1
+],
+[
+"losst",
+1
+],
+[
+"mehr",
+1
+],
+[
+"ruhich",
+1
+],
+[
+"streit",
+1
+]
+],
+"hbo:4994": [
+[
+"doch",
+21
+],
+[
+"jetzt",
+2
+],
+[
+"emol",
+1
+],
+[
+"bitt",
+1
+],
+[
+"loss doch",
+1
+],
+[
+"dann",
+1
+]
+],
+"hbo:4995": [
+[
+"roh",
+1
+]
+],
+"hbo:4997": [
+[
+"woischläuch",
+1
+]
+],
+"hbo:5002": [
+[
+"sacht",
+6
+]
+],
+"hbo:5003": [
+[
+"sollscht eh breche",
+1
+]
+],
+"hbo:5006": [
+[
+"will veracht",
+1
+],
+[
+"veracht",
+1
+]
+],
+"hbo:5009": [
+[
+"gejammer",
+2
+],
+[
+"gejammert",
+1
+]
+],
+"hbo:5012": [
+[
+"hawwe wild weider gebrillt",
+1
+]
+],
+"hbo:5015b": [
+[
+"nebo",
+1
+]
+],
+"hbo:5018": [
+[
+"nebusaradan",
+1
+]
+],
+"hbo:5019": [
+[
+"nebukadnezar",
+1
+]
+],
+"hbo:5027": [
+[
+"guck",
+1
+],
+[
+"aazugugge",
+1
+]
+],
+"hbo:5028": [
+[
+"nebat",
+1
+]
+],
+"hbo:5030": [
+[
+"prophet",
+7
+],
+[
+"prophede",
+5
+]
+],
+"hbo:5031": [
+[
+"prophetin",
+1
+]
+],
+"hbo:5045": [
+[
+"südland",
+1
+]
+],
+"hbo:5046": [
+[
+"hot gsacht",
+1
+],
+[
+"hot verzählt",
+1
+],
+[
+"erklärt",
+1
+],
+[
+"hot gezeigt",
+1
+],
+[
+"hawwe verzählt",
+1
+],
+[
+"gemeldt worre",
+1
+],
+[
+"saach",
+1
+],
+[
+"verzählt",
+1
+]
+],
+"hbo:5048": [
+[
+"gegeniwwer",
+4
+],
+[
+"basst",
+1
+],
+[
+"vor",
+1
+],
+[
+"grad vor hie",
+1
+]
+],
+"hbo:5050": [
+[
+"is ufgange",
+1
+]
+],
+"hbo:5057": [
+[
+"herrscher",
+2
+]
+],
+"hbo:5060": [
+[
+"langt aa",
+1
+]
+],
+"hbo:5061": [
+[
+"plaach",
+1
+]
+],
+"hbo:5062": [
+[
+"plaach",
+1
+],
+[
+"gschlaache",
+1
+],
+[
+"werd gschlaache",
+1
+]
+],
+"hbo:5063": [
+[
+"plaach",
+1
+]
+],
+"hbo:5065": [
+[
+"ufseher",
+1
+],
+[
+"antreiwer",
+1
+]
+],
+"hbo:5066": [
+[
+"is hiegange",
+4
+],
+[
+"sin hiegange",
+2
+],
+[
+"kummt her",
+1
+],
+[
+"gebrocht",
+1
+]
+],
+"hbo:5067": [
+[
+"mauer",
+1
+]
+],
+"hbo:5068": [
+[
+"treibt",
+1
+]
+],
+"hbo:5070": [
+[
+"nadab",
+1
+]
+],
+"hbo:5071": [
+[
+"freiwilliche opfer",
+1
+]
+],
+"hbo:5080": [
+[
+"verfiehrt werscht",
+1
+]
+],
+"hbo:5089a": [
+[
+"s",
+4
+],
+[
+"ere",
+2
+],
+[
+"devun",
+1
+],
+[
+"em",
+1
+],
+[
+"se",
+1
+],
+[
+"sie",
+1
+]
+],
+"hbo:5090": [
+[
+"hot gedriwwe",
+1
+],
+[
+"hot getriewe",
+1
+],
+[
+"hot gschickt",
+1
+],
+[
+"vorwärts gebrocht",
+1
+]
+],
+"hbo:5104": [
+[
+"fluss",
+2
+],
+[
+"euphrat",
+2
+],
+[
+"strom",
+1
+]
+],
+"hbo:5105a": [
+[
+"uns",
+59
+],
+[
+"unser",
+12
+],
+[
+"mir",
+9
+],
+[
+"unserm",
+6
+],
+[
+"unsere",
+5
+],
+[
+"mer",
+3
+],
+[
+"unser eigenes",
+1
+],
+[
+"vorhawwe",
+1
+]
+],
+"hbo:5105b": [
+[
+"devun",
+9
+],
+[
+"se",
+4
+],
+[
+"em",
+3
+],
+[
+"en",
+2
+],
+[
+"er",
+2
+],
+[
+"draus",
+1
+],
+[
+"aus stick",
+1
+],
+[
+"den",
+1
+]
+],
+"hbo:5115a": [
+[
+"will ehre",
+1
+]
+],
+"hbo:5117": [
+[
+"ruh gewwe",
+2
+],
+[
+"is hänge gebliwwe",
+1
+],
+[
+"hawwe niedergelosse",
+1
+],
+[
+"hawwe hiegebrocht",
+1
+],
+[
+"hot ruh gewwe",
+1
+]
+],
+"hbo:5126": [
+[
+"nun",
+3
+]
+],
+"hbo:5127": [
+[
+"is fortgerennt",
+2
+],
+[
+"gflicht",
+2
+],
+[
+"will abhaue",
+1
+],
+[
+"sin entgegegeloffe abhaue",
+1
+],
+[
+"verstecke",
+1
+],
+[
+"is gflicht",
+1
+]
+],
+"hbo:5128": [
+[
+"hot rumirre losse",
+1
+]
+],
+"hbo:5141": [
+[
+"ohrring",
+3
+]
+],
+"hbo:5146": [
+[
+"noah",
+20
+],
+[
+"em noah",
+1
+]
+],
+"hbo:5148": [
+[
+"hot gfiehrt",
+2
+],
+[
+"fiehre",
+1
+]
+],
+"hbo:5152": [
+[
+"vum nahor",
+1
+],
+[
+"nahor",
+1
+]
+],
+"hbo:5157": [
+[
+"werscht erbdeil gewwe",
+1
+]
+],
+"hbo:5158": [
+[
+"bach",
+2
+],
+[
+"bäch",
+1
+],
+[
+"dal",
+1
+]
+],
+"hbo:5159": [
+[
+"erbdeil",
+2
+]
+],
+"hbo:5162": [
+[
+"treeschde",
+2
+],
+[
+"hots leid gedaa",
+1
+],
+[
+"dut mer leid",
+1
+],
+[
+"is getreescht worre",
+1
+],
+[
+"kännt annerscht iwwerlege",
+1
+],
+[
+"hot mitleid ghabt",
+1
+]
+],
+"hbo:5168": [
+[
+"mir",
+2
+]
+],
+"hbo:5175": [
+[
+"schlang",
+6
+]
+],
+"hbo:5178": [
+[
+"kupfer",
+2
+],
+[
+"kupferkette",
+1
+]
+],
+"hbo:5186": [
+[
+"streck aus",
+6
+],
+[
+"hot ausgstreckt",
+6
+],
+[
+"ich ausstreck",
+1
+],
+[
+"hawwe hiegezooche",
+1
+]
+],
+"hbo:5188": [
+[
+"aahänger",
+1
+]
+],
+"hbo:5193": [
+[
+"hot aagelegt",
+1
+]
+],
+"hbo:5204a": [
+[
+"mich",
+27
+],
+[
+"ich",
+8
+],
+[
+"mer",
+6
+]
+],
+"hbo:5207": [
+[
+"gute",
+1
+],
+[
+"gfallt",
+1
+]
+],
+"hbo:5216": [
+[
+"lampe",
+1
+]
+],
+"hbo:5219": [
+[
+"gewerz",
+2
+]
+],
+"hbo:5221": [
+[
+"hot gschlaache",
+9
+],
+[
+"schlaach",
+4
+],
+[
+"gschlaache",
+3
+],
+[
+"schlaache",
+2
+],
+[
+"vernichde",
+1
+],
+[
+"umbringt",
+1
+],
+[
+"hot dotgschlaache",
+1
+],
+[
+"schlaachscht",
+1
+]
+],
+"hbo:5227": [
+[
+"fer",
+1
+]
+],
+"hbo:5230": [
+[
+"hawwe bschlosse",
+1
+]
+],
+"hbo:5234": [
+[
+"hot erkannt",
+4
+],
+[
+"guck",
+1
+],
+[
+"hawwe erkannt",
+1
+]
+],
+"hbo:5234a": [
+[
+"hot gedaa fremder",
+1
+]
+],
+"hbo:5236": [
+[
+"fremde",
+1
+]
+],
+"hbo:5237": [
+[
+"fremde",
+1
+]
+],
+"hbo:5254": [
+[
+"hot uf die prob gstellt",
+1
+],
+[
+"will priife",
+1
+],
+[
+"stellt prob",
+1
+],
+[
+"prob gstellt",
+1
+],
+[
+"priife",
+1
+]
+],
+"hbo:5265": [
+[
+"sin ufgebroche",
+6
+],
+[
+"ufgebroche",
+2
+],
+[
+"nooch weidergezooche",
+1
+],
+[
+"sin weidergezooche",
+1
+],
+[
+"sin hergezooche",
+1
+],
+[
+"solle weidergehe",
+1
+],
+[
+"is ufgebroche",
+1
+],
+[
+"is hergezooche",
+1
+]
+],
+"hbo:5271": [
+[
+"jugend",
+1
+]
+],
+"hbo:5273": [
+[
+"schää",
+1
+]
+],
+"hbo:5275": [
+[
+"sandale",
+2
+]
+],
+"hbo:5283": [
+[
+"naaman",
+2
+]
+],
+"hbo:5287": [
+[
+"hot noigschmisse",
+1
+]
+],
+"hbo:5288": [
+[
+"bu",
+13
+],
+[
+"knechde",
+2
+],
+[
+"buwe",
+1
+],
+[
+"junger",
+1
+],
+[
+"junge männer",
+1
+],
+[
+"kind",
+1
+]
+],
+"hbo:5291": [
+[
+"mädel",
+2
+]
+],
+"hbo:5301": [
+[
+"hot geblose",
+1
+]
+],
+"hbo:5307": [
+[
+"is gfalle",
+4
+],
+[
+"sin gfalle",
+3
+],
+[
+"hot falle losse",
+1
+],
+[
+"falle",
+1
+],
+[
+"werre falle",
+1
+],
+[
+"werd falle",
+1
+],
+[
+"kumme",
+1
+],
+[
+"zammegfalle",
+1
+]
+],
+"hbo:5310": [
+[
+"hawwe kaputtgschlaache",
+1
+]
+],
+"hbo:5310a": [
+[
+"stammt ab",
+1
+]
+],
+"hbo:5315": [
+[
+"seel",
+5
+],
+[
+"wese",
+4
+],
+[
+"diere",
+2
+],
+[
+"leit",
+2
+],
+[
+"kopp",
+1
+],
+[
+"lewe",
+1
+]
+],
+"hbo:5321": [
+[
+"naftali",
+3
+]
+],
+"hbo:5324": [
+[
+"stehe gebliwwe",
+1
+]
+],
+"hbo:5331": [
+[
+"immer",
+1
+]
+],
+"hbo:5337": [
+[
+"rett",
+1
+],
+[
+"rette",
+1
+],
+[
+"hoscht gerett",
+1
+],
+[
+"verschont",
+1
+],
+[
+"hawwe ausgeraubt",
+1
+],
+[
+"gerett",
+1
+]
+],
+"hbo:5347": [
+[
+"weibche",
+2
+],
+[
+"fraa",
+1
+],
+[
+"weiblich",
+1
+]
+],
+"hbo:5352": [
+[
+"losst unbstroft",
+1
+]
+],
+"hbo:5358": [
+[
+"rache genumme",
+1
+]
+],
+"hbo:5362a": [
+[
+"um rum",
+1
+]
+],
+"hbo:5375": [
+[
+"getraache",
+4
+],
+[
+"hot ufgeguckt",
+2
+],
+[
+"ufghowe",
+2
+],
+[
+"hole",
+2
+],
+[
+"waffedräächer",
+2
+],
+[
+"hot ghowe",
+1
+],
+[
+"hot aagfange",
+1
+],
+[
+"nemm uf",
+1
+]
+],
+"hbo:5377": [
+[
+"hot verfiehrt",
+1
+]
+],
+"hbo:5381": [
+[
+"hawwe oigholt",
+1
+]
+],
+"hbo:5387": [
+[
+"aafiehrer",
+4
+],
+[
+"ferschde",
+1
+]
+],
+"hbo:5394": [
+[
+"zieh aus",
+1
+],
+[
+"vertreibt",
+1
+]
+],
+"hbo:5397": [
+[
+"odem",
+2
+]
+],
+"hbo:5401": [
+[
+"hot kuss gewwe",
+3
+],
+[
+"solle richde",
+1
+]
+],
+"hbo:5406": [
+[
+"brief",
+1
+]
+],
+"hbo:5408": [
+[
+"stick schneide",
+1
+],
+[
+"hot stick gschnitte",
+1
+]
+],
+"hbo:5414": [
+[
+"hot gewwe",
+19
+],
+[
+"gewwe",
+14
+],
+[
+"geb",
+11
+],
+[
+"mach",
+3
+],
+[
+"hot gsteckt",
+3
+],
+[
+"gebt",
+3
+],
+[
+"hab gsetzt",
+2
+],
+[
+"will gewwe",
+2
+]
+],
+"hbo:5416": [
+[
+"natan",
+5
+]
+],
+"hbo:5422": [
+[
+"abgerisse",
+1
+]
+],
+"hbo:5437": [
+[
+"sin rumgezooche",
+3
+],
+[
+"drumrum gstanne",
+1
+],
+[
+"is fortgange",
+1
+],
+[
+"hot umweg gfiehrt",
+1
+],
+[
+"rumlaafe",
+1
+],
+[
+"is ausgwiche",
+1
+],
+[
+"zurickgedreht",
+1
+]
+],
+"hbo:5439": [
+[
+"ringsrum",
+5
+],
+[
+"drumrum",
+4
+],
+[
+"ringsrum rum",
+1
+],
+[
+"rum",
+1
+]
+],
+"hbo:5442": [
+[
+"dornehegg",
+1
+]
+],
+"hbo:5445": [
+[
+"nemmt sich",
+1
+]
+],
+"hbo:5450": [
+[
+"ärwet",
+2
+],
+[
+"fronärwet",
+1
+]
+],
+"hbo:5459": [
+[
+"schatz",
+1
+]
+],
+"hbo:5462": [
+[
+"hot zugemacht",
+2
+],
+[
+"hot oigschlosse",
+1
+],
+[
+"zugemacht",
+1
+],
+[
+"fescht zu",
+1
+]
+],
+"hbo:5470": [
+[
+"gfängnis",
+2
+]
+],
+"hbo:5483": [
+[
+"gäul",
+3
+],
+[
+"gaul",
+2
+]
+],
+"hbo:5488": [
+[
+"schilf",
+2
+],
+[
+"schilfmeer",
+1
+]
+],
+"hbo:5493": [
+[
+"hot weggenumme",
+1
+],
+[
+"hot abgezooche",
+1
+],
+[
+"will hiegehe",
+1
+],
+[
+"hiegange",
+1
+],
+[
+"hot losgemacht",
+1
+],
+[
+"sin abgewiche",
+1
+],
+[
+"weggange",
+1
+],
+[
+"hot liggelosse",
+1
+]
+],
+"hbo:5503": [
+[
+"händler",
+2
+]
+],
+"hbo:5512a": [
+[
+"sin",
+2
+]
+],
+"hbo:5514": [
+[
+"sinai",
+8
+]
+],
+"hbo:5518": [
+[
+"fleeschkessel",
+1
+]
+],
+"hbo:5523": [
+[
+"sukkoth",
+1
+]
+],
+"hbo:5545": [
+[
+"vergeb",
+2
+],
+[
+"hab vergewwe",
+1
+]
+],
+"hbo:5553": [
+[
+"felse",
+3
+]
+],
+"hbo:5561": [
+[
+"wohlriechende",
+1
+]
+],
+"hbo:5564": [
+[
+"soll uflege",
+1
+]
+],
+"hbo:5572": [
+[
+"dornbusch",
+5
+]
+],
+"hbo:5582": [
+[
+"halde",
+1
+]
+],
+"hbo:5587": [
+[
+"seit",
+1
+]
+],
+"hbo:5602": [
+[
+"schissel",
+1
+]
+],
+"hbo:5608": [
+[
+"hot verzählt",
+3
+],
+[
+"zähle",
+2
+],
+[
+"hawwe verzählt",
+2
+],
+[
+"zähl",
+1
+],
+[
+"messe",
+1
+]
+],
+"hbo:5608a": [
+[
+"schriftgelehrde",
+2
+]
+],
+"hbo:5612": [
+[
+"buch",
+4
+],
+[
+"gsetzbuch",
+1
+]
+],
+"hbo:5617": [
+[
+"sefarwajim",
+1
+]
+],
+"hbo:5619": [
+[
+"stääniche",
+1
+]
+],
+"hbo:5631": [
+[
+"hofbeamde",
+1
+]
+],
+"hbo:5641": [
+[
+"hot versteckt",
+1
+]
+],
+"hbo:5647": [
+[
+"diene",
+9
+],
+[
+"dient",
+3
+],
+[
+"gedient",
+3
+],
+[
+"bearweide",
+2
+],
+[
+"werd diene",
+1
+],
+[
+"solle diene",
+1
+],
+[
+"schaff",
+1
+],
+[
+"hot gschafft",
+1
+]
+],
+"hbo:5650": [
+[
+"knecht",
+23
+],
+[
+"knechde",
+10
+],
+[
+"hofleit",
+7
+],
+[
+"knechtschaft",
+2
+]
+],
+"hbo:5656": [
+[
+"ärwet",
+5
+],
+[
+"knechtschaft",
+2
+],
+[
+"gottesdienscht",
+2
+],
+[
+"fer",
+1
+],
+[
+"schaffe",
+1
+]
+],
+"hbo:5668": [
+[
+"wege",
+2
+]
+],
+"hbo:5674": [
+[
+"gange",
+2
+],
+[
+"is gezooche",
+1
+],
+[
+"vorbeikumme",
+1
+],
+[
+"geh",
+1
+],
+[
+"geh her",
+1
+],
+[
+"handelt gege",
+1
+],
+[
+"oitrittscht",
+1
+],
+[
+"gehscht",
+1
+]
+],
+"hbo:5676": [
+[
+"anner seit",
+3
+]
+],
+"hbo:5677": [
+[
+"eber",
+2
+]
+],
+"hbo:5680": [
+[
+"hebräer",
+4
+],
+[
+"hebräische",
+2
+],
+[
+"hebräerinne",
+1
+]
+],
+"hbo:5682": [
+[
+"abarimgebirch",
+1
+]
+],
+"hbo:5695": [
+[
+"kalb",
+4
+],
+[
+"kälwer",
+1
+]
+],
+"hbo:5699": [
+[
+"waache",
+2
+]
+],
+"hbo:5700a": [
+[
+"eglon",
+2
+]
+],
+"hbo:5703": [
+[
+"ewicher",
+1
+]
+],
+"hbo:5704": [
+[
+"bis",
+39
+],
+[
+"fer",
+4
+],
+[
+"wie",
+3
+],
+[
+"un",
+2
+],
+[
+"an",
+2
+],
+[
+"genauso",
+1
+],
+[
+"aa",
+1
+],
+[
+"niwwer",
+1
+]
+],
+"hbo:5707": [
+[
+"aussaache",
+1
+]
+],
+"hbo:5712": [
+[
+"gemoind",
+21
+]
+],
+"hbo:5715": [
+[
+"zeignis",
+3
+],
+[
+"zeignisse",
+1
+]
+],
+"hbo:5731": [
+[
+"eden",
+3
+]
+],
+"hbo:5749a": [
+[
+"ruf zeige aa",
+1
+],
+[
+"saach bscheid",
+1
+]
+],
+"hbo:5750": [
+[
+"mehr",
+13
+],
+[
+"noch",
+11
+],
+[
+"noch mehr",
+2
+],
+[
+"nimmer",
+2
+],
+[
+"in",
+1
+],
+[
+"solang",
+1
+],
+[
+"annere",
+1
+],
+[
+"lang",
+1
+]
+],
+"hbo:5755a": [
+[
+"awa",
+1
+]
+],
+"hbo:5769": [
+[
+"ewich",
+8
+],
+[
+"ewiche",
+3
+],
+[
+"ewichkeit",
+2
+],
+[
+"kumme",
+1
+],
+[
+"immer",
+1
+],
+[
+"heert nie uf",
+1
+]
+],
+"hbo:5771": [
+[
+"sinde",
+4
+],
+[
+"schuld",
+3
+]
+],
+"hbo:5774": [
+[
+"solle rumfliege",
+1
+]
+],
+"hbo:5775": [
+[
+"veggel",
+10
+]
+],
+"hbo:5782": [
+[
+"hot ufgeweckt",
+1
+]
+],
+"hbo:5785": [
+[
+"ledder",
+1
+],
+[
+"häut",
+1
+],
+[
+"haut",
+1
+]
+],
+"hbo:5786": [
+[
+"hot ausgstoche",
+1
+]
+],
+"hbo:5794": [
+[
+"starke",
+1
+],
+[
+"stark",
+1
+]
+],
+"hbo:5795": [
+[
+"gääß",
+2
+],
+[
+"geißbock",
+1
+]
+],
+"hbo:5797": [
+[
+"kraft",
+1
+]
+],
+"hbo:5800": [
+[
+"hawwe verlosse",
+2
+],
+[
+"geht fort",
+1
+],
+[
+"entzooche",
+1
+],
+[
+"hot gewwe",
+1
+],
+[
+"hot losse",
+1
+],
+[
+"verlosst",
+1
+],
+[
+"verlosse",
+1
+],
+[
+"hot gheert",
+1
+]
+],
+"hbo:5804": [
+[
+"gasa",
+1
+]
+],
+"hbo:5825": [
+[
+"aseka",
+2
+]
+],
+"hbo:5826": [
+[
+"helft",
+1
+],
+[
+"helf",
+1
+]
+],
+"hbo:5828": [
+[
+"hilf",
+1
+]
+],
+"hbo:5830": [
+[
+"esra",
+5
+]
+],
+"hbo:5857": [
+[
+"ai",
+1
+]
+],
+"hbo:5867a": [
+[
+"elam",
+1
+]
+],
+"hbo:5869": [
+[
+"aache",
+30
+],
+[
+"em",
+3
+],
+[
+"vor aache",
+3
+],
+[
+"bei",
+2
+],
+[
+"ufgeguckt",
+2
+],
+[
+"wasserquell",
+1
+],
+[
+"quell",
+1
+],
+[
+"aach",
+1
+]
+],
+"hbo:5889": [
+[
+"ausghungert",
+1
+]
+],
+"hbo:5892": [
+[
+"stadt",
+18
+],
+[
+"städt",
+11
+],
+[
+"vorrotsstädt",
+1
+]
+],
+"hbo:5903": [
+[
+"naggisch",
+3
+]
+],
+"hbo:5921": [
+[
+"iwwer",
+67
+],
+[
+"uf",
+66
+],
+[
+"gege",
+20
+],
+[
+"an",
+13
+],
+[
+"vun",
+10
+],
+[
+"am",
+8
+],
+[
+"wege",
+6
+],
+[
+"mit",
+6
+]
+],
+"hbo:5922": [
+[
+"in",
+1
+]
+],
+"hbo:5923": [
+[
+"joch",
+4
+]
+],
+"hbo:5927": [
+[
+"nausgfiehrt",
+5
+],
+[
+"geht nuf",
+4
+],
+[
+"is nufgange",
+4
+],
+[
+"sin nufgezooche",
+4
+],
+[
+"sin kumme",
+3
+],
+[
+"sin rufkumme",
+2
+],
+[
+"nufgange",
+2
+],
+[
+"nufgehe",
+2
+]
+],
+"hbo:5929": [
+[
+"feigeblädder",
+1
+],
+[
+"eelbaamblatt",
+1
+]
+],
+"hbo:5930": [
+[
+"brandopfer",
+11
+],
+[
+"brandopferaldar",
+1
+]
+],
+"hbo:5945a": [
+[
+"allerhegschde",
+3
+]
+],
+"hbo:5953": [
+[
+"mache lusdich",
+1
+]
+],
+"hbo:5959": [
+[
+"mädel",
+1
+]
+],
+"hbo:5971": [
+[
+"volk",
+107
+],
+[
+"leit",
+11
+],
+[
+"velger",
+3
+],
+[
+"kriegsvolk",
+2
+],
+[
+"volksstämm",
+1
+],
+[
+"des",
+1
+],
+[
+"vum",
+1
+]
+],
+"hbo:5971a": [
+[
+"leit",
+3
+]
+],
+"hbo:5973": [
+[
+"mit",
+26
+],
+[
+"bei",
+8
+],
+[
+"gege",
+3
+],
+[
+"beim",
+2
+],
+[
+"vun",
+2
+],
+[
+"dich",
+1
+],
+[
+"un",
+1
+]
+],
+"hbo:5975": [
+[
+"hawwe hiegstellt",
+3
+],
+[
+"gstanne",
+2
+],
+[
+"steh",
+2
+],
+[
+"is stehe gebliwwe",
+2
+],
+[
+"bstehe",
+2
+],
+[
+"is gstanne",
+1
+],
+[
+"wart",
+1
+],
+[
+"stehscht",
+1
+]
+],
+"hbo:5978": [
+[
+"mer",
+1
+],
+[
+"bei",
+1
+],
+[
+"fer",
+1
+],
+[
+"mit",
+1
+]
+],
+"hbo:5982": [
+[
+"wolkesäul",
+2
+],
+[
+"feiersäul",
+2
+],
+[
+"säule",
+1
+]
+],
+"hbo:5983": [
+[
+"ammoniter",
+2
+]
+],
+"hbo:5999": [
+[
+"leid",
+1
+]
+],
+"hbo:6002": [
+[
+"amalekiter",
+1
+]
+],
+"hbo:6003": [
+[
+"amalekiter",
+1
+]
+],
+"hbo:6010": [
+[
+"dal",
+2
+]
+],
+"hbo:6016a": [
+[
+"omermaß",
+1
+]
+],
+"hbo:6018": [
+[
+"omri",
+1
+]
+],
+"hbo:6025": [
+[
+"traube",
+1
+]
+],
+"hbo:6030": [
+[
+"hot zur antwort gewwe",
+4
+],
+[
+"antwort",
+4
+],
+[
+"antwort gewwe",
+3
+],
+[
+"hot antwort gewwe",
+3
+],
+[
+"sollscht aussaache",
+1
+]
+],
+"hbo:6031": [
+[
+"hot schlecht bhannelt",
+1
+],
+[
+"ordne dich unner",
+1
+],
+[
+"quäle",
+1
+],
+[
+"gequält",
+1
+],
+[
+"klää krigge",
+1
+]
+],
+"hbo:6031b": [
+[
+"gschrei",
+2
+],
+[
+"hot vorgsunge",
+1
+],
+[
+"gsang",
+1
+],
+[
+"hawwe gsunge",
+1
+],
+[
+"hawwe gsunge zur antwort",
+1
+]
+],
+"hbo:6040": [
+[
+"leide",
+1
+]
+],
+"hbo:6049a": [
+[
+"zammeziehe",
+1
+]
+],
+"hbo:6051": [
+[
+"wolk",
+8
+],
+[
+"wolkesäul",
+2
+],
+[
+"wolke",
+1
+]
+],
+"hbo:6060": [
+[
+"kette",
+1
+]
+],
+"hbo:6062": [
+[
+"enak",
+1
+]
+],
+"hbo:6075": [
+[
+"hawwe gewagt",
+1
+]
+],
+"hbo:6083": [
+[
+"staab",
+8
+]
+],
+"hbo:6084a": [
+[
+"ofra",
+2
+]
+],
+"hbo:6086": [
+[
+"baam",
+12
+],
+[
+"holz",
+12
+],
+[
+"bääm",
+7
+],
+[
+"obstbääm",
+1
+],
+[
+"zypresseholz",
+1
+],
+[
+"akazieholz",
+1
+],
+[
+"steckelcher holz",
+1
+]
+],
+"hbo:6087a": [
+[
+"hot geschmerzt",
+1
+],
+[
+"macht sorge",
+1
+]
+],
+"hbo:6089a": [
+[
+"schmerze",
+1
+]
+],
+"hbo:6093": [
+[
+"schmerze",
+1
+],
+[
+"mieh",
+1
+]
+],
+"hbo:6098": [
+[
+"des",
+1
+],
+[
+"gsacht",
+1
+]
+],
+"hbo:6099": [
+[
+"stärger",
+3
+]
+],
+"hbo:6105": [
+[
+"sin stark worre",
+1
+]
+],
+"hbo:6106": [
+[
+"knoche",
+3
+],
+[
+"genau",
+3
+],
+[
+"blut",
+1
+]
+],
+"hbo:6113": [
+[
+"losst",
+1
+]
+],
+"hbo:6117": [
+[
+"hot hinnergange",
+1
+]
+],
+"hbo:6118": [
+[
+"weil",
+1
+]
+],
+"hbo:6119": [
+[
+"fers",
+2
+]
+],
+"hbo:6123": [
+[
+"hot gfesselt",
+1
+]
+],
+"hbo:6131": [
+[
+"lahm mache",
+1
+]
+],
+"hbo:6135": [
+[
+"kinner kriggt",
+1
+]
+],
+"hbo:6137": [
+[
+"skorpione",
+1
+]
+],
+"hbo:6153": [
+[
+"owend",
+10
+]
+],
+"hbo:6157": [
+[
+"fliecheschwärm",
+4
+]
+],
+"hbo:6158": [
+[
+"rawe",
+2
+]
+],
+"hbo:6160": [
+[
+"ewene",
+2
+],
+[
+"araba",
+1
+]
+],
+"hbo:6172": [
+[
+"offe",
+1
+]
+],
+"hbo:6174": [
+[
+"naggisch",
+1
+]
+],
+"hbo:6175": [
+[
+"lischdicher",
+1
+]
+],
+"hbo:6185": [
+[
+"kinnerlos",
+1
+]
+],
+"hbo:6186": [
+[
+"hergericht",
+1
+],
+[
+"hot hergericht",
+1
+]
+],
+"hbo:6189": [
+[
+"unbschnittene",
+1
+]
+],
+"hbo:6190": [
+[
+"vorhaut",
+1
+]
+],
+"hbo:6195": [
+[
+"lischdich",
+1
+]
+],
+"hbo:6212": [
+[
+"kraut",
+6
+],
+[
+"planze",
+1
+]
+],
+"hbo:6213": [
+[
+"hot gemacht",
+27
+],
+[
+"hawwe gemacht",
+14
+],
+[
+"mach",
+13
+],
+[
+"gemacht",
+12
+],
+[
+"mache",
+9
+],
+[
+"gemacht hot",
+7
+],
+[
+"sollscht mache",
+5
+],
+[
+"gedaa",
+4
+]
+],
+"hbo:6215": [
+[
+"esau",
+20
+]
+],
+"hbo:6218": [
+[
+"zehde",
+2
+]
+],
+"hbo:6223": [
+[
+"reiche",
+1
+]
+],
+"hbo:6224": [
+[
+"zehde",
+1
+]
+],
+"hbo:6225": [
+[
+"war rauch oighüllt",
+1
+]
+],
+"hbo:6227": [
+[
+"rauch",
+2
+]
+],
+"hbo:6235": [
+[
+"zeh",
+5
+],
+[
+"hunnertunzeh",
+1
+],
+[
+"zehdausend",
+1
+]
+],
+"hbo:6240": [
+[
+"fuffzehde",
+2
+],
+[
+"fuffzeh",
+1
+],
+[
+"siwwezehde",
+1
+],
+[
+"zwelf",
+1
+],
+[
+"dreizeh",
+1
+],
+[
+"elf",
+1
+],
+[
+"verzehde",
+1
+],
+[
+"elfde",
+1
+]
+],
+"hbo:6242": [
+[
+"zwanzich",
+2
+],
+[
+"siwwenunzwanzichschde",
+1
+],
+[
+"zwanzichsde",
+1
+],
+[
+"hunnertzwanzich",
+1
+],
+[
+"zweeunzwanzichdausend",
+1
+],
+[
+"fimfunzwanzichschde",
+1
+]
+],
+"hbo:6249": [
+[
+"elfde",
+1
+]
+],
+"hbo:6253": [
+[
+"astarte",
+1
+]
+],
+"hbo:6256": [
+[
+"owend",
+2
+],
+[
+"zeit",
+1
+],
+[
+"worre",
+1
+],
+[
+"frieher",
+1
+]
+],
+"hbo:6258": [
+[
+"jetzt",
+24
+],
+[
+"vun",
+1
+],
+[
+"also",
+1
+]
+],
+"hbo:6279": [
+[
+"hot gebet",
+1
+],
+[
+"hot gebet erheert",
+1
+],
+[
+"bet",
+1
+]
+],
+"hbo:6286": [
+[
+"groß mache",
+1
+]
+],
+"hbo:6290": [
+[
+"paran",
+2
+]
+],
+"hbo:6293": [
+[
+"sin entgegekumme",
+1
+],
+[
+"schlägt",
+1
+],
+[
+"hot gelegt",
+1
+]
+],
+"hbo:6297": [
+[
+"leiche",
+2
+]
+],
+"hbo:6307": [
+[
+"paddan aram",
+3
+]
+],
+"hbo:6310": [
+[
+"mund",
+4
+],
+[
+"befehl",
+4
+],
+[
+"owwe",
+3
+],
+[
+"schnawwel",
+1
+],
+[
+"gern",
+1
+],
+[
+"wort",
+1
+],
+[
+"viel",
+1
+],
+[
+"braucht",
+1
+]
+],
+"hbo:6311": [
+[
+"do",
+1
+]
+],
+"hbo:6318": [
+[
+"potifar",
+1
+]
+],
+"hbo:6327": [
+[
+"hot verstreit",
+2
+],
+[
+"verstreit werre",
+1
+]
+],
+"hbo:6367": [
+[
+"pi hahiroth",
+2
+]
+],
+"hbo:6368": [
+[
+"ruß",
+1
+]
+],
+"hbo:6378": [
+[
+"flasch",
+1
+]
+],
+"hbo:6381": [
+[
+"wunner",
+1
+],
+[
+"schwer",
+1
+]
+],
+"hbo:6382": [
+[
+"wunnerbarer",
+1
+]
+],
+"hbo:6389": [
+[
+"peleg",
+1
+]
+],
+"hbo:6413": [
+[
+"rettung",
+1
+],
+[
+"rescht",
+1
+]
+],
+"hbo:6419": [
+[
+"hot gebet",
+1
+]
+],
+"hbo:6430": [
+[
+"philister",
+11
+]
+],
+"hbo:6435": [
+[
+"sunscht",
+5
+],
+[
+"net",
+2
+]
+],
+"hbo:6437": [
+[
+"hot umgeguckt",
+1
+],
+[
+"hell worre",
+1
+],
+[
+"abwendt",
+1
+],
+[
+"hiewendscht",
+1
+],
+[
+"is gange",
+1
+]
+],
+"hbo:6438": [
+[
+"ecke",
+1
+]
+],
+"hbo:6440": [
+[
+"vor",
+56
+],
+[
+"gsicht",
+15
+],
+[
+"wege",
+5
+],
+[
+"bei",
+4
+],
+[
+"de",
+3
+],
+[
+"erd",
+2
+],
+[
+"bodde",
+2
+],
+[
+"iwwer",
+2
+]
+],
+"hbo:6446": [
+[
+"bunde",
+2
+],
+[
+"bundes",
+1
+]
+],
+"hbo:6449": [
+[
+"pisga",
+1
+]
+],
+"hbo:6452": [
+[
+"geh vorbei",
+1
+],
+[
+"vorbeigange",
+1
+]
+],
+"hbo:6452a": [
+[
+"hinke",
+1
+],
+[
+"sin rumghinkt",
+1
+]
+],
+"hbo:6453": [
+[
+"passah",
+1
+],
+[
+"passahopfer",
+1
+]
+],
+"hbo:6458": [
+[
+"mach zurecht",
+1
+]
+],
+"hbo:6459": [
+[
+"bild",
+1
+]
+],
+"hbo:6470": [
+[
+"war unruhich",
+1
+]
+],
+"hbo:6471": [
+[
+"zweemol",
+4
+],
+[
+"siwwemol",
+4
+],
+[
+"jetzt",
+2
+],
+[
+"mol",
+2
+],
+[
+"äämol",
+2
+],
+[
+"diesmol",
+1
+]
+],
+"hbo:6484": [
+[
+"hot zugsetzt",
+1
+]
+],
+"hbo:6485": [
+[
+"ganz bstimmt",
+2
+],
+[
+"hot befohle",
+2
+],
+[
+"hot gekimmert",
+1
+],
+[
+"hot gsetzt",
+1
+],
+[
+"gsetzt",
+1
+],
+[
+"gezählte",
+1
+]
+],
+"hbo:6491": [
+[
+"ufgehe",
+1
+],
+[
+"sin ufgange",
+1
+],
+[
+"hot ufgemacht",
+1
+]
+],
+"hbo:6499": [
+[
+"ochs",
+4
+],
+[
+"ochse",
+1
+]
+],
+"hbo:6502": [
+[
+"piram",
+1
+]
+],
+"hbo:6504": [
+[
+"werre trenne",
+1
+]
+],
+"hbo:6509": [
+[
+"kriggt kinner",
+3
+],
+[
+"loss viel kinner krigge",
+2
+],
+[
+"hawwe kinner kriggt",
+2
+],
+[
+"kriggt junge",
+1
+],
+[
+"junge krigge",
+1
+]
+],
+"hbo:6510": [
+[
+"kieh",
+2
+]
+],
+"hbo:6522": [
+[
+"pheresiter",
+2
+]
+],
+"hbo:6524": [
+[
+"ufgebroche",
+1
+]
+],
+"hbo:6529": [
+[
+"frucht",
+8
+],
+[
+"obstbääm",
+1
+]
+],
+"hbo:6531": [
+[
+"erbarme",
+2
+]
+],
+"hbo:6532": [
+[
+"vorhang",
+1
+]
+],
+"hbo:6539": [
+[
+"persie",
+4
+]
+],
+"hbo:6544": [
+[
+"haltet ab",
+1
+]
+],
+"hbo:6547": [
+[
+"pharao",
+66
+]
+],
+"hbo:6555": [
+[
+"hawwe ausgebreit",
+1
+]
+],
+"hbo:6561": [
+[
+"hot abgemacht",
+1
+]
+],
+"hbo:6565": [
+[
+"gebroche hawwe",
+1
+]
+],
+"hbo:6566": [
+[
+"hawwe ausgebreit",
+1
+]
+],
+"hbo:6571": [
+[
+"reider",
+4
+]
+],
+"hbo:6572": [
+[
+"abschrift",
+1
+]
+],
+"hbo:6578": [
+[
+"euphrat",
+1
+]
+],
+"hbo:6584": [
+[
+"hawwe ausgezooche",
+1
+]
+],
+"hbo:6588": [
+[
+"unrecht",
+1
+]
+],
+"hbo:6597": [
+[
+"uf äämol",
+1
+]
+],
+"hbo:6605": [
+[
+"hot ufgemacht",
+3
+],
+[
+"ufgemacht",
+2
+],
+[
+"ufgemacht hot",
+1
+]
+],
+"hbo:6607": [
+[
+"oigang",
+2
+],
+[
+"door",
+1
+],
+[
+"am",
+1
+]
+],
+"hbo:6619": [
+[
+"pithom",
+1
+]
+],
+"hbo:6622": [
+[
+"auslege",
+3
+],
+[
+"hot ausgelegt",
+2
+],
+[
+"ausgelegt",
+1
+]
+],
+"hbo:6623": [
+[
+"bedeitung",
+1
+]
+],
+"hbo:6629": [
+[
+"schoof",
+8
+]
+],
+"hbo:6635": [
+[
+"scharre",
+2
+],
+[
+"zebaoth",
+2
+],
+[
+"dezu gheert",
+1
+],
+[
+"kriegsvolk",
+1
+]
+],
+"hbo:6651": [
+[
+"hot ufgspeichert",
+1
+]
+],
+"hbo:6654": [
+[
+"seit",
+1
+],
+[
+"bei",
+1
+]
+],
+"hbo:6662": [
+[
+"gerecht",
+2
+],
+[
+"gerechde",
+1
+],
+[
+"gerechder",
+1
+]
+],
+"hbo:6663": [
+[
+"macht gerecht",
+1
+]
+],
+"hbo:6666": [
+[
+"gerechdichkeit",
+3
+]
+],
+"hbo:6667a": [
+[
+"zedekia",
+3
+]
+],
+"hbo:6672": [
+[
+"dach",
+1
+]
+],
+"hbo:6672a": [
+[
+"middaach",
+3
+]
+],
+"hbo:6677": [
+[
+"hals",
+6
+]
+],
+"hbo:6679": [
+[
+"jach",
+1
+]
+],
+"hbo:6680": [
+[
+"befohle",
+12
+],
+[
+"hot befohle",
+5
+],
+[
+"befohle hot",
+4
+],
+[
+"befohle hab",
+2
+],
+[
+"ufgetraache",
+2
+],
+[
+"befehl",
+1
+],
+[
+"geb",
+1
+],
+[
+"geb befehl",
+1
+]
+],
+"hbo:6684": [
+[
+"hot gfascht",
+1
+]
+],
+"hbo:6685": [
+[
+"gfascht",
+1
+]
+],
+"hbo:6696b": [
+[
+"hot gformt",
+1
+]
+],
+"hbo:6697": [
+[
+"felse",
+2
+]
+],
+"hbo:6711": [
+[
+"lusdich gemacht",
+1
+],
+[
+"gspött macht",
+1
+],
+[
+"gspött mache",
+1
+],
+[
+"ausgelosse feire",
+1
+]
+],
+"hbo:6718": [
+[
+"wild",
+2
+],
+[
+"jache",
+1
+]
+],
+"hbo:6718a": [
+[
+"vorrot",
+1
+]
+],
+"hbo:6718b": [
+[
+"hawwe bote ausgewwe",
+1
+]
+],
+"hbo:6721": [
+[
+"sidon",
+2
+]
+],
+"hbo:6722": [
+[
+"sidonier",
+1
+]
+],
+"hbo:6738": [
+[
+"schutz",
+1
+]
+],
+"hbo:6742": [
+[
+"gerschtebrot",
+1
+]
+],
+"hbo:6743": [
+[
+"geglickt",
+1
+],
+[
+"glicke losse",
+1
+],
+[
+"werd gut gehe",
+1
+],
+[
+"werd glicke",
+1
+]
+],
+"hbo:6743a": [
+[
+"is kumme",
+1
+]
+],
+"hbo:6748": [
+[
+"gebrode",
+2
+]
+],
+"hbo:6754": [
+[
+"bild",
+3
+]
+],
+"hbo:6757": [
+[
+"dodesschadde",
+1
+]
+],
+"hbo:6763": [
+[
+"rippe",
+2
+]
+],
+"hbo:6770": [
+[
+"hot durscht ghabt",
+1
+]
+],
+"hbo:6772": [
+[
+"durscht",
+1
+]
+],
+"hbo:6779": [
+[
+"is gewachse",
+1
+],
+[
+"hot wachse losse",
+1
+],
+[
+"werd traache",
+1
+],
+[
+"rauskumme",
+1
+]
+],
+"hbo:6790": [
+[
+"zin",
+2
+]
+],
+"hbo:6798": [
+[
+"verderrt",
+1
+]
+],
+"hbo:6810": [
+[
+"jingere",
+1
+]
+],
+"hbo:6817": [
+[
+"hot ufgschriee",
+1
+],
+[
+"gebrillt",
+1
+],
+[
+"hawwe gekrische",
+1
+],
+[
+"schreischt",
+1
+],
+[
+"hot gekrische",
+1
+],
+[
+"sin zammegerufe worre",
+1
+]
+],
+"hbo:6818": [
+[
+"brille",
+1
+],
+[
+"hilfeschrei",
+1
+],
+[
+"gschrei",
+1
+]
+],
+"hbo:6823": [
+[
+"sollscht iwwerziehe",
+1
+]
+],
+"hbo:6835": [
+[
+"kriegel",
+3
+]
+],
+"hbo:6845": [
+[
+"hot versteckt",
+1
+],
+[
+"verstecke",
+1
+]
+],
+"hbo:6852": [
+[
+"fortgehe",
+1
+]
+],
+"hbo:6854": [
+[
+"frösch",
+2
+]
+],
+"hbo:6855": [
+[
+"zippora",
+1
+]
+],
+"hbo:6862a": [
+[
+"foinde",
+1
+]
+],
+"hbo:6865": [
+[
+"tyrus",
+1
+]
+],
+"hbo:6875": [
+[
+"salb",
+2
+]
+],
+"hbo:6879": [
+[
+"aussätzich",
+1
+]
+],
+"hbo:6883": [
+[
+"aussatz",
+1
+]
+],
+"hbo:6884": [
+[
+"priife",
+1
+]
+],
+"hbo:6886": [
+[
+"zarpat",
+1
+]
+],
+"hbo:6887": [
+[
+"is not kumme",
+1
+],
+[
+"geflickt",
+1
+],
+[
+"ware not",
+1
+]
+],
+"hbo:6888": [
+[
+"zereda",
+1
+]
+],
+"hbo:6891": [
+[
+"zarethan",
+1
+]
+],
+"hbo:6900": [
+[
+"grab",
+1
+]
+],
+"hbo:6903": [
+[
+"nämlich",
+1
+]
+],
+"hbo:6908": [
+[
+"hot oigsammelt",
+1
+],
+[
+"hawwe sich versammelt",
+1
+],
+[
+"hot versammelt",
+1
+]
+],
+"hbo:6912": [
+[
+"hawwe begrawe",
+1
+],
+[
+"hot begrawe",
+1
+],
+[
+"is begrawe worre",
+1
+]
+],
+"hbo:6913": [
+[
+"gräwer",
+1
+],
+[
+"grab",
+1
+]
+],
+"hbo:6915": [
+[
+"hot verneigt",
+2
+],
+[
+"hawwe verneigt",
+1
+]
+],
+"hbo:6918": [
+[
+"heilich",
+1
+]
+],
+"hbo:6921": [
+[
+"oschdwind",
+4
+]
+],
+"hbo:6924": [
+[
+"oschde",
+4
+]
+],
+"hbo:6925": [
+[
+"vum",
+1
+]
+],
+"hbo:6939": [
+[
+"kidron",
+1
+]
+],
+"hbo:6942": [
+[
+"heilich erweise",
+2
+],
+[
+"hot heilich gemacht",
+1
+],
+[
+"heilich hältscht",
+1
+],
+[
+"hot gereinicht",
+1
+]
+],
+"hbo:6944": [
+[
+"heiliches",
+1
+]
+],
+"hbo:6945": [
+[
+"tembelhurer",
+1
+]
+],
+"hbo:6946": [
+[
+"kadesch",
+2
+]
+],
+"hbo:6950": [
+[
+"hot versammelt",
+3
+],
+[
+"versammel",
+1
+]
+],
+"hbo:6951": [
+[
+"versammlung",
+4
+],
+[
+"gemoind",
+2
+],
+[
+"haufe",
+1
+]
+],
+"hbo:6960a": [
+[
+"soll zammekumme",
+1
+]
+],
+"hbo:6963": [
+[
+"stimm",
+17
+],
+[
+"dunner",
+3
+],
+[
+"laut",
+2
+],
+[
+"ton",
+2
+],
+[
+"gschrei",
+2
+],
+[
+"lauder",
+2
+],
+[
+"druf",
+1
+],
+[
+"heile",
+1
+]
+],
+"hbo:6965": [
+[
+"is ufgstanne",
+5
+],
+[
+"schließ",
+4
+],
+[
+"steh uf",
+3
+],
+[
+"macht uf",
+2
+],
+[
+"is ufgebroche",
+2
+],
+[
+"will schließe",
+1
+],
+[
+"gschlosse hab",
+1
+],
+[
+"hot sich uf de weg gemacht",
+1
+]
+],
+"hbo:6967": [
+[
+"hoch",
+2
+]
+],
+"hbo:6973": [
+[
+"angscht kriggt",
+1
+]
+],
+"hbo:6975": [
+[
+"dorne",
+1
+]
+],
+"hbo:6996": [
+[
+"jingere",
+2
+],
+[
+"klänes",
+1
+],
+[
+"kläänschte",
+1
+]
+],
+"hbo:6996a": [
+[
+"jingschder",
+2
+],
+[
+"jingschde",
+2
+],
+[
+"klänere",
+1
+],
+[
+"kläne",
+1
+]
+],
+"hbo:6999": [
+[
+"solle ufgehe losse",
+1
+],
+[
+"weihrauch verbrenne",
+1
+]
+],
+"hbo:7004": [
+[
+"weihrauchaldar",
+1
+],
+[
+"weihrauch",
+1
+]
+],
+"hbo:7019": [
+[
+"summer",
+1
+]
+],
+"hbo:7023": [
+[
+"wand",
+1
+]
+],
+"hbo:7028": [
+[
+"kischon",
+1
+]
+],
+"hbo:7043": [
+[
+"zurickgange",
+2
+],
+[
+"verfluche",
+1
+],
+[
+"verflucht",
+1
+],
+[
+"hot veracht",
+1
+],
+[
+"veracht mich",
+1
+],
+[
+"mach leicht",
+1
+],
+[
+"genuch gewese",
+1
+],
+[
+"hot klää gemacht",
+1
+]
+],
+"hbo:7045": [
+[
+"fluch",
+1
+]
+],
+"hbo:7049": [
+[
+"hot gschmisse",
+1
+]
+],
+"hbo:7050": [
+[
+"schleider",
+1
+]
+],
+"hbo:7058": [
+[
+"mehl",
+3
+]
+],
+"hbo:7062": [
+[
+"haufeweis",
+1
+]
+],
+"hbo:7064": [
+[
+"kammere",
+1
+]
+],
+"hbo:7065": [
+[
+"hot neid kriggt",
+1
+],
+[
+"sin neidisch worre",
+1
+]
+],
+"hbo:7068": [
+[
+"eifer",
+1
+]
+],
+"hbo:7069": [
+[
+"hot gekaaft",
+1
+]
+],
+"hbo:7069a": [
+[
+"gschaffe hot",
+1
+]
+],
+"hbo:7070": [
+[
+"halm",
+1
+]
+],
+"hbo:7075": [
+[
+"vieh",
+1
+]
+],
+"hbo:7093": [
+[
+"nooch",
+3
+],
+[
+"end",
+2
+],
+[
+"wo",
+1
+]
+],
+"hbo:7097": [
+[
+"vorne",
+2
+],
+[
+"druf",
+1
+]
+],
+"hbo:7105": [
+[
+"ernt",
+3
+]
+],
+"hbo:7107": [
+[
+"is bees worre",
+1
+]
+],
+"hbo:7120": [
+[
+"kält",
+1
+]
+],
+"hbo:7121": [
+[
+"hot genennt",
+10
+],
+[
+"hot gerufe",
+8
+],
+[
+"hot gewwe",
+4
+],
+[
+"hot kriggt",
+3
+],
+[
+"hot rufe losse",
+3
+],
+[
+"heeße",
+2
+],
+[
+"sollscht nenne",
+2
+],
+[
+"hot zugerufe",
+2
+]
+],
+"hbo:7122": [
+[
+"entgege",
+7
+],
+[
+"ausbricht",
+1
+],
+[
+"is begeggent",
+1
+],
+[
+"entgegegeloffe",
+1
+],
+[
+"entgege gehe",
+1
+]
+],
+"hbo:7126": [
+[
+"nääkumme",
+2
+],
+[
+"kummt glei",
+1
+],
+[
+"war",
+1
+],
+[
+"kumm",
+1
+],
+[
+"is nääkumme",
+1
+],
+[
+"ans nääkumme",
+1
+],
+[
+"opfere",
+1
+],
+[
+"soll bringe",
+1
+]
+],
+"hbo:7130": [
+[
+"midde",
+3
+],
+[
+"unner",
+1
+],
+[
+"bauch",
+1
+],
+[
+"im",
+1
+],
+[
+"innereie",
+1
+],
+[
+"em",
+1
+],
+[
+"aus midde",
+1
+],
+[
+"nah",
+1
+]
+],
+"hbo:7133": [
+[
+"opfergab",
+1
+],
+[
+"opfer",
+1
+]
+],
+"hbo:7136": [
+[
+"bassiert",
+1
+]
+],
+"hbo:7138": [
+[
+"nah",
+2
+],
+[
+"nägschde",
+1
+],
+[
+"kerzer",
+1
+],
+[
+"nochber",
+1
+]
+],
+"hbo:7157": [
+[
+"kirjat jearim",
+1
+]
+],
+"hbo:7160": [
+[
+"gstrahlt",
+1
+]
+],
+"hbo:7161": [
+[
+"härner",
+3
+],
+[
+"eelhorn",
+2
+]
+],
+"hbo:7165": [
+[
+"hooke",
+1
+]
+],
+"hbo:7167": [
+[
+"hot verrisse",
+1
+],
+[
+"hawwe verrisse",
+1
+],
+[
+"wegreiße",
+1
+],
+[
+"reiße",
+1
+],
+[
+"reiß weg",
+1
+]
+],
+"hbo:7175": [
+[
+"brette",
+1
+]
+],
+"hbo:7182": [
+[
+"ufgepasst",
+1
+]
+],
+"hbo:7185": [
+[
+"verstocke",
+1
+],
+[
+"schwer gemacht",
+1
+]
+],
+"hbo:7186": [
+[
+"hart",
+4
+],
+[
+"schwerer",
+1
+],
+[
+"sture",
+1
+]
+],
+"hbo:7197": [
+[
+"sammel",
+1
+]
+],
+"hbo:7198": [
+[
+"booche",
+5
+],
+[
+"bogeschitze",
+1
+]
+],
+"hbo:7199": [
+[
+"bogeschitz",
+1
+]
+],
+"hbo:7200": [
+[
+"gsehe",
+22
+],
+[
+"hot gsehe",
+20
+],
+[
+"guck",
+8
+],
+[
+"sehe",
+7
+],
+[
+"seht",
+6
+],
+[
+"hab gsehe",
+5
+],
+[
+"is erschiene",
+5
+],
+[
+"werd sehe",
+5
+]
+],
+"hbo:7210": [
+[
+"ausgsehe",
+1
+]
+],
+"hbo:7218": [
+[
+"kopp",
+4
+],
+[
+"spitz",
+4
+],
+[
+"haufe",
+2
+],
+[
+"aafiehrer",
+1
+],
+[
+"heh",
+1
+],
+[
+"owwerschde",
+1
+],
+[
+"am aafang",
+1
+]
+],
+"hbo:7223": [
+[
+"erschde",
+5
+],
+[
+"erschde mol",
+1
+],
+[
+"frieher",
+1
+]
+],
+"hbo:7225": [
+[
+"aafang",
+1
+]
+],
+"hbo:7227": [
+[
+"viel",
+5
+],
+[
+"lange",
+3
+],
+[
+"genuch",
+2
+],
+[
+"mehr",
+2
+],
+[
+"groß",
+1
+],
+[
+"äldere",
+1
+],
+[
+"zahlreicher",
+1
+],
+[
+"lang",
+1
+]
+],
+"hbo:7227a": [
+[
+"owwerschde",
+1
+]
+],
+"hbo:7230": [
+[
+"lauder",
+1
+],
+[
+"hülle fülle",
+1
+],
+[
+"viel",
+1
+]
+],
+"hbo:7231": [
+[
+"vermehre",
+1
+]
+],
+"hbo:7233": [
+[
+"zehdausende",
+2
+]
+],
+"hbo:7235": [
+[
+"werd viel",
+4
+],
+[
+"viel werre losse",
+2
+],
+[
+"solle viel werre",
+1
+],
+[
+"mach arg groß",
+1
+],
+[
+"is gstieche",
+1
+],
+[
+"viel werre",
+1
+],
+[
+"mach arg viel",
+1
+],
+[
+"will viel werre losse",
+1
+]
+],
+"hbo:7235a": [
+[
+"gude",
+1
+]
+],
+"hbo:7235b": [
+[
+"groß",
+1
+],
+[
+"viel",
+1
+]
+],
+"hbo:7242": [
+[
+"kett",
+1
+]
+],
+"hbo:7251": [
+[
+"viereckich",
+1
+]
+],
+"hbo:7259": [
+[
+"rebekka",
+9
+]
+],
+"hbo:7270": [
+[
+"spione",
+6
+],
+[
+"ausspioniere",
+1
+],
+[
+"ausspioniert",
+1
+]
+],
+"hbo:7272": [
+[
+"fieß",
+4
+],
+[
+"hinner",
+1
+]
+],
+"hbo:7273": [
+[
+"fuß",
+1
+]
+],
+"hbo:7275": [
+[
+"stääniche",
+1
+],
+[
+"hot gstäänicht",
+1
+]
+],
+"hbo:7287": [
+[
+"soll herrsche",
+1
+],
+[
+"herrscht",
+1
+]
+],
+"hbo:7291": [
+[
+"hawwe verfolgt",
+2
+],
+[
+"sin hergjagt",
+1
+],
+[
+"hot verfolgt",
+1
+]
+],
+"hbo:7306a": [
+[
+"hot gerochde",
+2
+]
+],
+"hbo:7307": [
+[
+"geischt",
+5
+],
+[
+"odem",
+3
+],
+[
+"oschdwind",
+3
+],
+[
+"owendwind",
+1
+]
+],
+"hbo:7311": [
+[
+"is hoch gstieche",
+1
+],
+[
+"hot ufghowe",
+1
+],
+[
+"heb hoch",
+1
+],
+[
+"will hochhalde",
+1
+],
+[
+"hot ghowe",
+1
+]
+],
+"hbo:7321": [
+[
+"hot gebrillt",
+3
+],
+[
+"brillt",
+1
+],
+[
+"hot gerufe",
+1
+]
+],
+"hbo:7323": [
+[
+"is geloffe",
+1
+],
+[
+"hawwe schnell rausgholt",
+1
+],
+[
+"geloffe",
+1
+]
+],
+"hbo:7330": [
+[
+"mager",
+1
+]
+],
+"hbo:7339": [
+[
+"platz",
+1
+]
+],
+"hbo:7341": [
+[
+"breit",
+2
+]
+],
+"hbo:7342": [
+[
+"breites",
+1
+]
+],
+"hbo:7343": [
+[
+"rahab",
+2
+]
+],
+"hbo:7346": [
+[
+"rehabeam",
+7
+]
+],
+"hbo:7347": [
+[
+"handmiehl",
+1
+]
+],
+"hbo:7350": [
+[
+"weidem",
+3
+],
+[
+"weit weg",
+1
+],
+[
+"weit fort",
+1
+]
+],
+"hbo:7354": [
+[
+"rahel",
+9
+]
+],
+"hbo:7356": [
+[
+"erbarme",
+1
+]
+],
+"hbo:7358": [
+[
+"mudderleib",
+1
+]
+],
+"hbo:7363": [
+[
+"hot gschwebt",
+1
+]
+],
+"hbo:7364": [
+[
+"wäsch dich",
+2
+],
+[
+"bade",
+1
+],
+[
+"gebadt",
+1
+]
+],
+"hbo:7368": [
+[
+"fort",
+1
+],
+[
+"weit weg",
+1
+]
+],
+"hbo:7378": [
+[
+"streit",
+2
+],
+[
+"hot gstreit",
+1
+],
+[
+"streide",
+1
+],
+[
+"soll streide",
+1
+]
+],
+"hbo:7381": [
+[
+"geruch",
+5
+]
+],
+"hbo:7386": [
+[
+"leer",
+1
+],
+[
+"leere",
+1
+]
+],
+"hbo:7392": [
+[
+"reider",
+2
+],
+[
+"hot fahre losse",
+1
+]
+],
+"hbo:7393": [
+[
+"waache",
+7
+]
+],
+"hbo:7399": [
+[
+"hab gut",
+4
+]
+],
+"hbo:7408": [
+[
+"zammegebrocht hawwe",
+1
+],
+[
+"zammegebrocht hot",
+1
+],
+[
+"kriggt hot",
+1
+],
+[
+"erworbe",
+1
+]
+],
+"hbo:7411": [
+[
+"hot gschmisse",
+2
+]
+],
+"hbo:7414": [
+[
+"rama",
+1
+]
+],
+"hbo:7420": [
+[
+"speer",
+1
+]
+],
+"hbo:7430": [
+[
+"krabbelt",
+3
+],
+[
+"sich regt",
+1
+],
+[
+"regt",
+1
+]
+],
+"hbo:7431": [
+[
+"krabbelt",
+6
+],
+[
+"was",
+1
+]
+],
+"hbo:7451": [
+[
+"bees",
+7
+],
+[
+"beese",
+2
+],
+[
+"wildes",
+1
+],
+[
+"hässlich",
+1
+],
+[
+"unglick",
+1
+],
+[
+"schlecht",
+1
+],
+[
+"beeses",
+1
+],
+[
+"gfallt",
+1
+]
+],
+"hbo:7451b": [
+[
+"bosheit",
+1
+],
+[
+"wildes",
+1
+],
+[
+"unglick",
+1
+],
+[
+"ebbes",
+1
+]
+],
+"hbo:7452": [
+[
+"gebrillt",
+1
+]
+],
+"hbo:7453": [
+[
+"nochber",
+4
+],
+[
+"kumbel",
+3
+],
+[
+"nägschde",
+1
+]
+],
+"hbo:7455": [
+[
+"hässliche",
+1
+]
+],
+"hbo:7456": [
+[
+"ausghungert",
+1
+]
+],
+"hbo:7458": [
+[
+"hungersnot",
+8
+],
+[
+"hunger",
+1
+]
+],
+"hbo:7459": [
+[
+"hunger",
+1
+]
+],
+"hbo:7462": [
+[
+"hiede",
+2
+],
+[
+"hiede schoof",
+1
+],
+[
+"hawwe gfresse",
+1
+],
+[
+"ghiet",
+1
+]
+],
+"hbo:7466": [
+[
+"regu",
+1
+]
+],
+"hbo:7473": [
+[
+"hirde",
+1
+]
+],
+"hbo:7486": [
+[
+"ramses",
+3
+]
+],
+"hbo:7489": [
+[
+"hot net gfalle",
+2
+],
+[
+"schwer gfalle",
+1
+],
+[
+"mach sorge",
+1
+],
+[
+"hoscht bees gedaa",
+1
+],
+[
+"hot bees gedaa",
+1
+]
+],
+"hbo:7495": [
+[
+"sin gsund worre",
+1
+]
+],
+"hbo:7503": [
+[
+"losst falle",
+1
+],
+[
+"verloss",
+1
+]
+],
+"hbo:7504": [
+[
+"schwach",
+1
+]
+],
+"hbo:7508": [
+[
+"refidim",
+2
+]
+],
+"hbo:7521": [
+[
+"hoscht freindlich ufgenumme",
+1
+]
+],
+"hbo:7523": [
+[
+"sollscht umbringe",
+1
+]
+],
+"hbo:7533": [
+[
+"hawwe gstoße",
+1
+]
+],
+"hbo:7534": [
+[
+"mager",
+1
+]
+],
+"hbo:7535": [
+[
+"bloß",
+3
+],
+[
+"awwer",
+1
+],
+[
+"trotzdem",
+1
+]
+],
+"hbo:7549": [
+[
+"himmelsgewelb",
+5
+],
+[
+"gewelb",
+3
+],
+[
+"am",
+1
+]
+],
+"hbo:7563": [
+[
+"schuldich",
+1
+],
+[
+"gottlose",
+1
+]
+],
+"hbo:7585": [
+[
+"grab",
+1
+],
+[
+"dodereich",
+1
+]
+],
+"hbo:7586": [
+[
+"saul",
+12
+]
+],
+"hbo:7592": [
+[
+"hot gfroocht",
+1
+],
+[
+"hawwe verlangt",
+1
+],
+[
+"hawwe gewwe",
+1
+],
+[
+"hawwe gfroocht",
+1
+],
+[
+"verlangt",
+1
+]
+],
+"hbo:7604": [
+[
+"iwwrich gebliwwe is",
+1
+],
+[
+"iwwerich gelosse",
+1
+],
+[
+"is iwwerich gebliwwe",
+1
+],
+[
+"hawwe iwwrich gelosse",
+1
+],
+[
+"sin iwwerichgebliwwe",
+1
+],
+[
+"iwwrich",
+1
+],
+[
+"iwwrich gebliwwe",
+1
+],
+[
+"sin iwwrich gebliwwe",
+1
+]
+],
+"hbo:7611": [
+[
+"iwwerich",
+1
+]
+],
+"hbo:7617": [
+[
+"hawwe mitgenumme",
+1
+]
+],
+"hbo:7620": [
+[
+"hochzeitswoch",
+2
+]
+],
+"hbo:7626": [
+[
+"stamm",
+3
+],
+[
+"stämm",
+2
+]
+],
+"hbo:7628": [
+[
+"gfangene",
+1
+],
+[
+"gfangeschaft",
+1
+]
+],
+"hbo:7637": [
+[
+"siwwede",
+10
+]
+],
+"hbo:7641": [
+[
+"ähre",
+6
+]
+],
+"hbo:7646": [
+[
+"satt",
+1
+],
+[
+"satt werre",
+1
+]
+],
+"hbo:7647": [
+[
+"hülle fülle",
+4
+]
+],
+"hbo:7648": [
+[
+"satt",
+1
+],
+[
+"hülle un fülle",
+1
+]
+],
+"hbo:7649": [
+[
+"lebenssatt",
+2
+]
+],
+"hbo:7650": [
+[
+"zugschwore",
+10
+],
+[
+"hab gschwore",
+1
+],
+[
+"will schwere losse",
+1
+],
+[
+"schwer",
+1
+],
+[
+"hot gschwore",
+1
+],
+[
+"gschwore",
+1
+],
+[
+"hot schwere losse",
+1
+],
+[
+"hawwe zugschwore",
+1
+]
+],
+"hbo:7651": [
+[
+"siwwe",
+21
+],
+[
+"siwwemol",
+4
+],
+[
+"siwwezehde",
+1
+],
+[
+"siwwenunzwanzichschde",
+1
+],
+[
+"dausendsiwwehunnert",
+1
+]
+],
+"hbo:7655": [
+[
+"siwwe",
+1
+]
+],
+"hbo:7657": [
+[
+"fimfunsiwwzich",
+1
+],
+[
+"hunnertfimfunsiwwzich",
+1
+]
+],
+"hbo:7665": [
+[
+"hot kaputtgschmisse",
+1
+],
+[
+"kaputtgschmisse",
+1
+],
+[
+"hawwe kaputtgschlaache",
+1
+]
+],
+"hbo:7666": [
+[
+"kaafe",
+3
+],
+[
+"korn kaafe",
+2
+],
+[
+"verkaaft",
+1
+]
+],
+"hbo:7668": [
+[
+"korn",
+2
+]
+],
+"hbo:7673": [
+[
+"hot ausgeruht",
+1
+],
+[
+"ausgeruht hot",
+1
+],
+[
+"solle ufheere",
+1
+]
+],
+"hbo:7676": [
+[
+"schabbes",
+2
+]
+],
+"hbo:7703": [
+[
+"is verwiescht",
+1
+]
+],
+"hbo:7704": [
+[
+"feld",
+11
+],
+[
+"wilde",
+2
+],
+[
+"felder",
+1
+]
+],
+"hbo:7706": [
+[
+"allmächdiche",
+3
+]
+],
+"hbo:7710": [
+[
+"verbrennt",
+1
+]
+],
+"hbo:7716": [
+[
+"lamm",
+7
+],
+[
+"schoof",
+1
+]
+],
+"hbo:7720": [
+[
+"möndle",
+1
+]
+],
+"hbo:7723": [
+[
+"missbrauche",
+1
+],
+[
+"missbraucht",
+1
+]
+],
+"hbo:7725": [
+[
+"zurickkumme",
+4
+],
+[
+"is zurickgange",
+3
+],
+[
+"is zurickkumme",
+3
+],
+[
+"zurickgehe",
+3
+],
+[
+"sin zurickkumme",
+2
+],
+[
+"zurickkummscht",
+1
+],
+[
+"kummscht zurick",
+1
+],
+[
+"nooch",
+1
+]
+],
+"hbo:7752": [
+[
+"peitsche",
+1
+]
+],
+"hbo:7760": [
+[
+"leg",
+3
+],
+[
+"hot gemacht",
+3
+],
+[
+"mach",
+2
+],
+[
+"gelegt",
+2
+],
+[
+"hot gelegt",
+2
+],
+[
+"mache",
+2
+],
+[
+"hot hiegsetzt",
+1
+],
+[
+"setze",
+1
+]
+],
+"hbo:7775": [
+[
+"hilfeschrei",
+1
+]
+],
+"hbo:7779": [
+[
+"werd zertrete",
+1
+],
+[
+"werscht beiße",
+1
+]
+],
+"hbo:7782": [
+[
+"härner",
+9
+],
+[
+"widderhorn",
+2
+],
+[
+"widderhärner",
+2
+]
+],
+"hbo:7793": [
+[
+"schur",
+1
+]
+],
+"hbo:7794": [
+[
+"ochse",
+2
+]
+],
+"hbo:7812a": [
+[
+"hawwe gebickt",
+5
+],
+[
+"hot aagebet",
+3
+],
+[
+"solle bicke",
+2
+],
+[
+"bicke",
+2
+],
+[
+"hawwe sich gebickt",
+2
+],
+[
+"aazubede",
+1
+],
+[
+"hawwe verneigt",
+1
+],
+[
+"bickscht",
+1
+]
+],
+"hbo:7819": [
+[
+"hawwe gschlacht",
+2
+],
+[
+"soll schlachde",
+2
+],
+[
+"schlachde",
+1
+],
+[
+"hot abgschlacht",
+1
+],
+[
+"hot gschlacht",
+1
+]
+],
+"hbo:7822": [
+[
+"gschwier",
+3
+]
+],
+"hbo:7832": [
+[
+"gedanzt",
+1
+]
+],
+"hbo:7837": [
+[
+"morge",
+1
+]
+],
+"hbo:7843": [
+[
+"vernichde",
+4
+],
+[
+"is kaputtgange",
+1
+],
+[
+"hot schlimm gsindicht",
+1
+],
+[
+"hawwe getriwwe",
+1
+],
+[
+"hawwe kaputtgemacht",
+1
+],
+[
+"kaputtzumache",
+1
+]
+],
+"hbo:7845": [
+[
+"verwesung",
+1
+]
+],
+"hbo:7848": [
+[
+"akazieholz",
+1
+]
+],
+"hbo:7851": [
+[
+"schittim",
+1
+]
+],
+"hbo:7852": [
+[
+"hot groll ghabt",
+1
+]
+],
+"hbo:7860": [
+[
+"vorarweider",
+1
+],
+[
+"beamde",
+1
+]
+],
+"hbo:7872": [
+[
+"alder",
+1
+]
+],
+"hbo:7873": [
+[
+"fortgange",
+1
+]
+],
+"hbo:7879": [
+[
+"gedanke",
+1
+]
+],
+"hbo:7880": [
+[
+"strauch",
+1
+],
+[
+"sträucher",
+1
+]
+],
+"hbo:7891": [
+[
+"hawwe gsunge",
+1
+],
+[
+"singe",
+1
+],
+[
+"singt",
+1
+],
+[
+"gsunge",
+1
+]
+],
+"hbo:7892a": [
+[
+"lobgsang",
+1
+]
+],
+"hbo:7896": [
+[
+"setz",
+1
+]
+],
+"hbo:7901": [
+[
+"schlof",
+2
+],
+[
+"schlofe",
+2
+],
+[
+"hawwe gschlofe",
+1
+],
+[
+"schlofe gelegt",
+1
+],
+[
+"leischt",
+1
+],
+[
+"hot gschlofe",
+1
+],
+[
+"gelege",
+1
+],
+[
+"is zur ruh gange",
+1
+]
+],
+"hbo:7911": [
+[
+"werd vergesse",
+1
+]
+],
+"hbo:7919": [
+[
+"gscheit werd",
+1
+],
+[
+"dir glickt",
+1
+]
+],
+"hbo:7921": [
+[
+"kinnerlos werr kinnerlos",
+1
+]
+],
+"hbo:7925": [
+[
+"frieh ufgstanne",
+2
+],
+[
+"is frieh ufgstanne",
+1
+],
+[
+"sin frieh ufgstanne",
+1
+],
+[
+"sin ufgstanne",
+1
+],
+[
+"immer widder",
+1
+]
+],
+"hbo:7926": [
+[
+"schulder",
+3
+]
+],
+"hbo:7927a": [
+[
+"sichem",
+6
+]
+],
+"hbo:7931": [
+[
+"hot hiegstellt",
+1
+],
+[
+"will wohne",
+1
+],
+[
+"is stehe gebliwwe",
+1
+],
+[
+"wohne loss",
+1
+]
+],
+"hbo:7934": [
+[
+"nochber",
+1
+]
+],
+"hbo:7939": [
+[
+"belohnung",
+1
+],
+[
+"lohn",
+1
+]
+],
+"hbo:7958": [
+[
+"wachtle",
+1
+]
+],
+"hbo:7965": [
+[
+"friede",
+3
+],
+[
+"gut",
+2
+],
+[
+"geht",
+2
+],
+[
+"freindliches",
+1
+],
+[
+"geht gut",
+1
+],
+[
+"friedefirscht",
+1
+]
+],
+"hbo:7969": [
+[
+"drei",
+13
+],
+[
+"dreihunnert",
+4
+],
+[
+"dreizeh",
+1
+]
+],
+"hbo:7970": [
+[
+"dreißich",
+2
+],
+[
+"vierhunnertdreißich",
+2
+]
+],
+"hbo:7971": [
+[
+"hot gschickt",
+18
+],
+[
+"schick",
+6
+],
+[
+"hot fortgschickt",
+4
+],
+[
+"gehe losst",
+4
+],
+[
+"gschickt",
+4
+],
+[
+"gehe losse",
+4
+],
+[
+"hot hiegschickt",
+4
+],
+[
+"hot fortfliege losse",
+3
+]
+],
+"hbo:7972": [
+[
+"bischt gschickt",
+1
+]
+],
+"hbo:7974": [
+[
+"schelach",
+2
+]
+],
+"hbo:7979": [
+[
+"disch",
+1
+]
+],
+"hbo:7989": [
+[
+"herrscher",
+1
+]
+],
+"hbo:7991": [
+[
+"hauptleit",
+1
+]
+],
+"hbo:7991b": [
+[
+"instrumende",
+1
+]
+],
+"hbo:7992": [
+[
+"dridde",
+4
+],
+[
+"driddes",
+1
+]
+],
+"hbo:7993": [
+[
+"hot gschmisse",
+3
+],
+[
+"hot gelegt",
+1
+],
+[
+"schmeiße",
+1
+],
+[
+"hawwe gschmisse",
+1
+],
+[
+"schmeißt",
+1
+],
+[
+"schmeiß",
+1
+],
+[
+"hot runnergschmisse",
+1
+],
+[
+"vertriwwe",
+1
+]
+],
+"hbo:7998": [
+[
+"kriegsbeut",
+1
+]
+],
+"hbo:7999": [
+[
+"hawwe friede gemacht",
+1
+],
+[
+"is ferdich worre",
+1
+]
+],
+"hbo:8002": [
+[
+"dankopfer",
+2
+]
+],
+"hbo:8003": [
+[
+"ganz",
+2
+]
+],
+"hbo:8004": [
+[
+"salem",
+1
+]
+],
+"hbo:8010": [
+[
+"salomo",
+5
+]
+],
+"hbo:8025": [
+[
+"zieh",
+1
+]
+],
+"hbo:8027": [
+[
+"macht driddes mol",
+1
+],
+[
+"hawwe driddes mol gemacht",
+1
+]
+],
+"hbo:8032": [
+[
+"schun frieher",
+1
+]
+],
+"hbo:8033": [
+[
+"dort",
+25
+],
+[
+"drin",
+3
+],
+[
+"do",
+3
+],
+[
+"draus",
+1
+],
+[
+"noikummscht",
+1
+],
+[
+"druf",
+1
+],
+[
+"rausgholt",
+1
+]
+],
+"hbo:8034": [
+[
+"name",
+24
+],
+[
+"gheeße",
+3
+],
+[
+"heeße",
+1
+]
+],
+"hbo:8035": [
+[
+"sem",
+3
+]
+],
+"hbo:8040": [
+[
+"links",
+2
+]
+],
+"hbo:8050": [
+[
+"samuel",
+8
+]
+],
+"hbo:8055": [
+[
+"werd freie",
+1
+]
+],
+"hbo:8057": [
+[
+"freid",
+2
+]
+],
+"hbo:8064": [
+[
+"himmel",
+30
+],
+[
+"himmelsgewelb",
+4
+],
+[
+"luft",
+1
+]
+],
+"hbo:8066": [
+[
+"achde",
+1
+]
+],
+"hbo:8071": [
+[
+"kleeder",
+3
+],
+[
+"kleed",
+1
+]
+],
+"hbo:8081": [
+[
+"eel",
+5
+],
+[
+"eelhorn",
+2
+],
+[
+"salbeel",
+1
+]
+],
+"hbo:8082": [
+[
+"fett",
+1
+]
+],
+"hbo:8083": [
+[
+"acht",
+1
+]
+],
+"hbo:8084": [
+[
+"sechsunachtzich",
+1
+],
+[
+"hunnertachtzichdausend",
+1
+]
+],
+"hbo:8085": [
+[
+"gheert",
+13
+],
+[
+"hot gheert",
+7
+],
+[
+"hawwe gheert",
+6
+],
+[
+"heer",
+5
+],
+[
+"hab gheert",
+4
+],
+[
+"heere",
+3
+],
+[
+"gheert hoscht",
+2
+],
+[
+"heert",
+2
+]
+],
+"hbo:8089": [
+[
+"ruf",
+1
+]
+],
+"hbo:8095": [
+[
+"simeon",
+1
+]
+],
+"hbo:8098": [
+[
+"schemaja",
+1
+]
+],
+"hbo:8104": [
+[
+"halt",
+3
+],
+[
+"sollt halde",
+2
+],
+[
+"ghalde",
+2
+],
+[
+"bewache",
+1
+],
+[
+"sollscht halde",
+1
+],
+[
+"halde sollt",
+1
+],
+[
+"hot gemerkt",
+1
+],
+[
+"guck",
+1
+]
+],
+"hbo:8111": [
+[
+"samaria",
+6
+]
+],
+"hbo:8121": [
+[
+"sunn",
+4
+]
+],
+"hbo:8130": [
+[
+"ghasst",
+2
+],
+[
+"hawwe ghasst",
+1
+],
+[
+"foinde",
+1
+]
+],
+"hbo:8138a": [
+[
+"kumme",
+1
+],
+[
+"macht zweddes mol",
+1
+],
+[
+"hawwe zweddes mol gemacht",
+1
+]
+],
+"hbo:8141": [
+[
+"johr",
+47
+],
+[
+"zwee johr",
+2
+],
+[
+"sechsunachtzich",
+1
+],
+[
+"neinunneinzich",
+1
+],
+[
+"johr alt",
+1
+],
+[
+"johre",
+1
+]
+],
+"hbo:8145": [
+[
+"zwedde",
+7
+],
+[
+"zweddes",
+1
+]
+],
+"hbo:8147": [
+[
+"zwee",
+22
+],
+[
+"zwelf",
+1
+],
+[
+"zweeunzwanzichdausend",
+1
+],
+[
+"zwedde",
+1
+],
+[
+"paar",
+1
+],
+[
+"zweeunfuffzich",
+1
+]
+],
+"hbo:8152": [
+[
+"schinar",
+1
+]
+],
+"hbo:8154": [
+[
+"räuwer",
+1
+],
+[
+"ausgeraubt",
+1
+]
+],
+"hbo:8155": [
+[
+"hawwe ausgeraubt",
+1
+]
+],
+"hbo:8159": [
+[
+"heere",
+1
+]
+],
+"hbo:8163": [
+[
+"hoorich",
+1
+]
+],
+"hbo:8163a": [
+[
+"geißbock",
+1
+]
+],
+"hbo:8179": [
+[
+"stadtdoore",
+1
+],
+[
+"stadt",
+1
+],
+[
+"wasserdoor",
+1
+]
+],
+"hbo:8181": [
+[
+"hoor",
+1
+]
+],
+"hbo:8184": [
+[
+"gerschtebrot",
+1
+]
+],
+"hbo:8193": [
+[
+"sprooch",
+4
+],
+[
+"ufer",
+4
+],
+[
+"grenz",
+1
+]
+],
+"hbo:8198": [
+[
+"magd",
+6
+],
+[
+"mägd",
+1
+]
+],
+"hbo:8199": [
+[
+"richder",
+7
+],
+[
+"soll richder soi",
+1
+],
+[
+"regiere",
+1
+]
+],
+"hbo:8201": [
+[
+"strafgerichte",
+2
+]
+],
+"hbo:8210": [
+[
+"geloffe",
+1
+]
+],
+"hbo:8242": [
+[
+"sacktuch",
+1
+],
+[
+"kornsack",
+1
+],
+[
+"säck",
+1
+]
+],
+"hbo:8247": [
+[
+"mandle",
+1
+]
+],
+"hbo:8248": [
+[
+"hot trinke gewwe",
+1
+],
+[
+"hot trinke losse",
+1
+],
+[
+"känne trinke",
+1
+]
+],
+"hbo:8267": [
+[
+"liegewerter",
+1
+],
+[
+"falsch",
+1
+]
+],
+"hbo:8269": [
+[
+"owwerschde",
+3
+],
+[
+"owwermundschenk",
+1
+],
+[
+"owwerbäcker",
+1
+],
+[
+"ufseher",
+1
+],
+[
+"aafiehrer",
+1
+],
+[
+"friedefirscht",
+1
+]
+],
+"hbo:8283": [
+[
+"sara",
+10
+]
+],
+"hbo:8286": [
+[
+"serug",
+1
+]
+],
+"hbo:8297": [
+[
+"sarai",
+10
+]
+],
+"hbo:8313": [
+[
+"hot verbrennt",
+2
+],
+[
+"misst verbrenne",
+1
+],
+[
+"verbrenne",
+1
+]
+],
+"hbo:8317": [
+[
+"solls wimmle",
+1
+],
+[
+"ausbreide",
+1
+],
+[
+"sin mehr worre",
+1
+],
+[
+"werd wimmle",
+1
+]
+],
+"hbo:8334": [
+[
+"hot diene",
+1
+]
+],
+"hbo:8336": [
+[
+"leine",
+1
+]
+],
+"hbo:8337": [
+[
+"sechs",
+3
+],
+[
+"sechshunnertunäände",
+1
+],
+[
+"sechsunachtzich",
+1
+],
+[
+"sechshunnertdausend",
+1
+],
+[
+"sechshunnert",
+1
+]
+],
+"hbo:8345": [
+[
+"sechschde",
+2
+]
+],
+"hbo:8346": [
+[
+"sechzich",
+1
+]
+],
+"hbo:8354": [
+[
+"trinke",
+4
+],
+[
+"kann trinke",
+1
+],
+[
+"getrunke",
+1
+],
+[
+"hawwe getrunke",
+1
+],
+[
+"hot getrunke",
+1
+]
+],
+"hbo:8378": [
+[
+"freed",
+1
+]
+],
+"hbo:8380": [
+[
+"zwilling",
+1
+]
+],
+"hbo:8384": [
+[
+"feigeblädder",
+1
+]
+],
+"hbo:8389": [
+[
+"mann",
+1
+],
+[
+"schää",
+1
+],
+[
+"hässlich",
+1
+]
+],
+"hbo:8392": [
+[
+"arch",
+22
+],
+[
+"korb",
+2
+]
+],
+"hbo:8403": [
+[
+"muschder",
+2
+]
+],
+"hbo:8414": [
+[
+"wiescht",
+1
+]
+],
+"hbo:8415": [
+[
+"dief",
+1
+],
+[
+"brunne",
+1
+]
+],
+"hbo:8432": [
+[
+"midde",
+15
+],
+[
+"in",
+2
+],
+[
+"zwische",
+1
+],
+[
+"stadt",
+1
+],
+[
+"ihrer midde",
+1
+],
+[
+"vun",
+1
+],
+[
+"drin",
+1
+]
+],
+"hbo:8446": [
+[
+"auszuspioniere",
+3
+],
+[
+"ausspioniert",
+3
+],
+[
+"suche",
+1
+],
+[
+"solle ausspioniere",
+1
+],
+[
+"ausspioniere",
+1
+]
+],
+"hbo:8451": [
+[
+"gsetz",
+4
+],
+[
+"gebode",
+1
+],
+[
+"gsetzbuch",
+1
+]
+],
+"hbo:8453": [
+[
+"leit",
+1
+]
+],
+"hbo:8478": [
+[
+"unner",
+8
+],
+[
+"statt",
+2
+],
+[
+"unne",
+2
+],
+[
+"stell",
+1
+],
+[
+"an stell",
+1
+],
+[
+"platz",
+1
+],
+[
+"fer",
+1
+],
+[
+"ringsrum",
+1
+]
+],
+"hbo:8482": [
+[
+"unnerschdes",
+1
+]
+],
+"hbo:8484": [
+[
+"zwedde",
+1
+]
+],
+"hbo:8492": [
+[
+"moscht",
+1
+]
+],
+"hbo:8518": [
+[
+"hot ufhänge",
+1
+]
+],
+"hbo:8519": [
+[
+"murre",
+3
+]
+],
+"hbo:8522": [
+[
+"köcher",
+1
+]
+],
+"hbo:8535": [
+[
+"ruhicher",
+1
+]
+],
+"hbo:8544": [
+[
+"bild",
+1
+]
+],
+"hbo:8548": [
+[
+"immer widder",
+1
+]
+],
+"hbo:8549": [
+[
+"ohne fehler",
+2
+],
+[
+"fromm",
+1
+],
+[
+"ganze",
+1
+],
+[
+"ehrlich",
+1
+]
+],
+"hbo:8552": [
+[
+"leie",
+1
+],
+[
+"weg war",
+1
+],
+[
+"ware vorbei",
+1
+],
+[
+"ganz",
+1
+],
+[
+"ganz war",
+1
+]
+],
+"hbo:8569": [
+[
+"zorn",
+1
+]
+],
+"hbo:8574": [
+[
+"backofe",
+1
+]
+],
+"hbo:8582": [
+[
+"is rumgeirrt",
+1
+],
+[
+"sin rumgeirrt",
+1
+]
+],
+"hbo:8585": [
+[
+"grawe",
+2
+]
+],
+"hbo:8591": [
+[
+"ausgelacht",
+1
+]
+],
+"hbo:8596": [
+[
+"tamburin",
+2
+],
+[
+"tamburine",
+1
+]
+],
+"hbo:8609": [
+[
+"hawwe zammegenäht",
+1
+]
+],
+"hbo:8610": [
+[
+"hot gepackt",
+1
+],
+[
+"packt",
+1
+],
+[
+"hawwe gepackt",
+1
+]
+],
+"hbo:8628": [
+[
+"hawwe geblose",
+5
+],
+[
+"geblose",
+2
+],
+[
+"blose",
+1
+]
+],
+"hbo:8639": [
+[
+"diefe schlof",
+1
+]
+],
+"hbo:8641": [
+[
+"spende",
+2
+]
+],
+"hbo:8643": [
+[
+"gebrillt",
+1
+],
+[
+"gerufe",
+1
+]
+],
+"hbo:8646": [
+[
+"terach",
+1
+]
+],
+"hbo:8659": [
+[
+"tarsis",
+1
+]
+],
+"hbo:8664": [
+[
+"de tischbiter",
+1
+]
+],
+"hbo:8668": [
+[
+"gewinne",
+1
+]
+],
+"hbo:8669": [
+[
+"sehne",
+1
+]
+],
+"hbo:8671": [
+[
+"neinde",
+2
+]
+],
+"hbo:8672": [
+[
+"neinunneinzich",
+1
+]
+],
+"hbo:8673": [
+[
+"neinunneinzich",
+1
+]
+]
+}
+}
